@@ -1,0 +1,11 @@
+Environment record, written 2026-11-23 12:08:34 +03
+fingerprint list: ENVIRONMENT_after.sha256 (437 files), its own SHA-256: b3967041d99b0fca87df556c6727533a4fc576ef23026ce3e811d3acc378f405
+java folder: /opt/homebrew/Cellar/openjdk@21/21.0.13.0.2/libexec/openjdk.jdk/Contents/Home
+java -version:
+  openjdk version "21.0.13.0.2" 2026-10-22
+  OpenJDK Runtime Environment Homebrew (build 21.0.13.0.2)
+  OpenJDK 64-Bit Server VM Homebrew (build 21.0.13.0.2, mixed mode, sharing)
+homebrew pinned formulae: 
+macOS: 26.5.1 (build 25F80)
+kernel: Darwin MacBook-Air.local 25.5.0 Darwin Kernel Version 25.5.0: Mon Apr 27 20:41:26 PDT 2026; root:xnu-12377.121.6~2/RELEASE_ARM64_T8132 arm64
+machine: Mac16,12, 10 cores (4 performance + 6 efficiency), 16 GB memory

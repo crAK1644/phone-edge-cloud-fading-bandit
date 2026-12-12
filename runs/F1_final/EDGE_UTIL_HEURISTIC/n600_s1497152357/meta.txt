@@ -1,0 +1,8 @@
+policy=EDGE_UTIL_HEURISTIC
+phones=600
+seed=1497152357
+java=openjdk version "21.0.13.0.2" 2026-10-22
+environment_sha256=dd36e83b7ec136426f9da6c872149c847768eba99da52faca250f33b19f05a79
+start=2026-10-28 05:40:10
+end=2026-10-28 05:52:50
+exit=0

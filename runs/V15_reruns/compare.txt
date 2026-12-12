@@ -1,0 +1,11 @@
+FADING_BANDIT_NO_FADE n200 s304403160: compared 8 files, 0 differ
+FADING_BANDIT_NO_FADE n400 s630657802: compared 8 files, 0 differ
+FADING_BANDIT n500 s245858420: compared 8 files, 0 differ
+PLAIN_BANDIT n100 s245858420: compared 8 files, 0 differ
+FADING_BANDIT_NO_FADE n600 s617280462: compared 8 files, 0 differ
+PLAIN_BANDIT n200 s617280462: compared 8 files, 0 differ
+MOBILE_UTIL_HEURISTIC n100 s630657802: compared 8 files, 0 differ
+FADING_BANDIT_NO_FADE n600 s630657802: compared 8 files, 0 differ
+PLAIN_BANDIT n500 s1375532850: compared 8 files, 0 differ
+MOBILE_UTIL_HEURISTIC n300 s245858420: compared 8 files, 0 differ
+identical: 10 of 10

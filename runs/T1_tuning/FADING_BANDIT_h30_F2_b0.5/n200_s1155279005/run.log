@@ -1,0 +1,45 @@
+Simulation started at 25/10/2026 00:17:18
+Simulation seed: 1155279005
+----------------------------------------------------------------------
+Output folder is available; cleaning 'out'
+Scenario started at 25/10/2026 00:17:18
+Scenario: DEFAULT_SCENARIO - Policy: FADING_BANDIT - #iteration: 1
+Duration: 30.0 min (warm up period: 5.0 min) - #devices: 200
+Creating tasks...Done, 
+Creating device locations...Done.
+Learner FADING_BANDIT: h=30.0 s, F=2.0, BETA=0.5, failures=true, pages per place=true
+SimManager is starting...Done.
+.........10.........20.........30.........40.........50.........60.........70.........80.........90.........100
+AUGMENTED_REALITY
+# of tasks (Edge/Cloud): 30456(17698/8574)
+# of failed tasks (Edge/Cloud): 539(169/106)
+# of completed tasks (Edge/Cloud): 29917(17529/8468)
+---------------------------------------
+HEALTH_APP
+# of tasks (Edge/Cloud): 19266(8649/6978)
+# of failed tasks (Edge/Cloud): 51(24/27)
+# of completed tasks (Edge/Cloud): 19215(8625/6951)
+---------------------------------------
+INFOTAINMENT_APP
+# of tasks (Edge/Cloud): 12214(6315/2836)
+# of failed tasks (Edge/Cloud): 95(52/39)
+# of completed tasks (Edge/Cloud): 12119(6263/2797)
+---------------------------------------
+# of tasks (Edge/Cloud/Mobile): 61936(32662/18388/10886)
+# of failed tasks (Edge/Cloud/Mobile): 685(245/172/268)
+# of completed tasks (Edge/Cloud/Mobile): 61251(32417/18216/10618)
+# of uncompleted tasks (Edge/Cloud/Mobile): 142(50/19/73)
+# of failed tasks due to vm capacity (Edge/Cloud/Mobile): 268(0/0/268)
+# of failed tasks due to Mobility/WLAN Range/Network(WLAN/MAN/WAN/GSM): 394/0/23(0/0/23/0)
+percentage of failed tasks: 1.105980%
+average service time: 3.223120 seconds. (on Edge: 2.254612, on Cloud: 3.237892, on Mobile: 6.154656)
+average processing time: 2.208217 seconds. (on Edge: 2.081156, on Cloud: 0.133979, on Mobile: 6.154656)
+average network delay: 1.227733 seconds. (LAN delay: 0.157106, MAN delay: 0.018746, WAN delay: 3.103913, GSM delay: 0.000000)
+average server utilization Edge/Cloud/Mobile: 1.756151/0.342475/3.898997
+average cost: 0.0$
+average overhead: 365.38360565745285 ns
+average QoE (for all): 0.0%
+average QoE (for executed): 0.0%
+Scenario finished at 25/10/2026 00:18:17. It took 59 Seconds
+----------------------------------------------------------------------
+Simulation finished at 25/10/2026 00:18:17. It took 59 Seconds

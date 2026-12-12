@@ -1,0 +1,360 @@
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/PLAIN_BANDIT_b0.1/n1000_s20261023 20261023 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/PLAIN_BANDIT_b0.1/n1000_s1155279005 1155279005 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/PLAIN_BANDIT_b0.1/n1000_s1959278633 1959278633 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F2_b0.1/n1000_s20261023 20261023 -Dlearner.h=30 -Dlearner.F=2 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F2_b0.1/n1000_s1155279005 1155279005 -Dlearner.h=30 -Dlearner.F=2 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F2_b0.1/n1000_s1959278633 1959278633 -Dlearner.h=30 -Dlearner.F=2 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F4_b0.1/n1000_s20261023 20261023 -Dlearner.h=30 -Dlearner.F=4 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F4_b0.1/n1000_s1155279005 1155279005 -Dlearner.h=30 -Dlearner.F=4 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F4_b0.1/n1000_s1959278633 1959278633 -Dlearner.h=30 -Dlearner.F=4 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F8_b0.1/n1000_s20261023 20261023 -Dlearner.h=30 -Dlearner.F=8 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F8_b0.1/n1000_s1155279005 1155279005 -Dlearner.h=30 -Dlearner.F=8 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F8_b0.1/n1000_s1959278633 1959278633 -Dlearner.h=30 -Dlearner.F=8 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F2_b0.1/n1000_s20261023 20261023 -Dlearner.h=60 -Dlearner.F=2 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F2_b0.1/n1000_s1155279005 1155279005 -Dlearner.h=60 -Dlearner.F=2 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F2_b0.1/n1000_s1959278633 1959278633 -Dlearner.h=60 -Dlearner.F=2 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F4_b0.1/n1000_s20261023 20261023 -Dlearner.h=60 -Dlearner.F=4 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F4_b0.1/n1000_s1155279005 1155279005 -Dlearner.h=60 -Dlearner.F=4 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F4_b0.1/n1000_s1959278633 1959278633 -Dlearner.h=60 -Dlearner.F=4 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F8_b0.1/n1000_s20261023 20261023 -Dlearner.h=60 -Dlearner.F=8 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F8_b0.1/n1000_s1155279005 1155279005 -Dlearner.h=60 -Dlearner.F=8 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F8_b0.1/n1000_s1959278633 1959278633 -Dlearner.h=60 -Dlearner.F=8 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F2_b0.1/n1000_s20261023 20261023 -Dlearner.h=120 -Dlearner.F=2 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F2_b0.1/n1000_s1155279005 1155279005 -Dlearner.h=120 -Dlearner.F=2 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F2_b0.1/n1000_s1959278633 1959278633 -Dlearner.h=120 -Dlearner.F=2 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F4_b0.1/n1000_s20261023 20261023 -Dlearner.h=120 -Dlearner.F=4 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F4_b0.1/n1000_s1155279005 1155279005 -Dlearner.h=120 -Dlearner.F=4 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F4_b0.1/n1000_s1959278633 1959278633 -Dlearner.h=120 -Dlearner.F=4 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F8_b0.1/n1000_s20261023 20261023 -Dlearner.h=120 -Dlearner.F=8 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F8_b0.1/n1000_s1155279005 1155279005 -Dlearner.h=120 -Dlearner.F=8 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F8_b0.1/n1000_s1959278633 1959278633 -Dlearner.h=120 -Dlearner.F=8 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/PLAIN_BANDIT_b0.25/n1000_s20261023 20261023 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/PLAIN_BANDIT_b0.25/n1000_s1155279005 1155279005 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/PLAIN_BANDIT_b0.25/n1000_s1959278633 1959278633 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F2_b0.25/n1000_s20261023 20261023 -Dlearner.h=30 -Dlearner.F=2 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F2_b0.25/n1000_s1155279005 1155279005 -Dlearner.h=30 -Dlearner.F=2 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F2_b0.25/n1000_s1959278633 1959278633 -Dlearner.h=30 -Dlearner.F=2 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F4_b0.25/n1000_s20261023 20261023 -Dlearner.h=30 -Dlearner.F=4 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F4_b0.25/n1000_s1155279005 1155279005 -Dlearner.h=30 -Dlearner.F=4 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F4_b0.25/n1000_s1959278633 1959278633 -Dlearner.h=30 -Dlearner.F=4 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F8_b0.25/n1000_s20261023 20261023 -Dlearner.h=30 -Dlearner.F=8 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F8_b0.25/n1000_s1155279005 1155279005 -Dlearner.h=30 -Dlearner.F=8 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F8_b0.25/n1000_s1959278633 1959278633 -Dlearner.h=30 -Dlearner.F=8 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F2_b0.25/n1000_s20261023 20261023 -Dlearner.h=60 -Dlearner.F=2 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F2_b0.25/n1000_s1155279005 1155279005 -Dlearner.h=60 -Dlearner.F=2 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F2_b0.25/n1000_s1959278633 1959278633 -Dlearner.h=60 -Dlearner.F=2 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F4_b0.25/n1000_s20261023 20261023 -Dlearner.h=60 -Dlearner.F=4 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F4_b0.25/n1000_s1155279005 1155279005 -Dlearner.h=60 -Dlearner.F=4 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F4_b0.25/n1000_s1959278633 1959278633 -Dlearner.h=60 -Dlearner.F=4 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F8_b0.25/n1000_s20261023 20261023 -Dlearner.h=60 -Dlearner.F=8 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F8_b0.25/n1000_s1155279005 1155279005 -Dlearner.h=60 -Dlearner.F=8 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F8_b0.25/n1000_s1959278633 1959278633 -Dlearner.h=60 -Dlearner.F=8 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F2_b0.25/n1000_s20261023 20261023 -Dlearner.h=120 -Dlearner.F=2 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F2_b0.25/n1000_s1155279005 1155279005 -Dlearner.h=120 -Dlearner.F=2 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F2_b0.25/n1000_s1959278633 1959278633 -Dlearner.h=120 -Dlearner.F=2 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F4_b0.25/n1000_s20261023 20261023 -Dlearner.h=120 -Dlearner.F=4 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F4_b0.25/n1000_s1155279005 1155279005 -Dlearner.h=120 -Dlearner.F=4 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F4_b0.25/n1000_s1959278633 1959278633 -Dlearner.h=120 -Dlearner.F=4 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F8_b0.25/n1000_s20261023 20261023 -Dlearner.h=120 -Dlearner.F=8 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F8_b0.25/n1000_s1155279005 1155279005 -Dlearner.h=120 -Dlearner.F=8 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F8_b0.25/n1000_s1959278633 1959278633 -Dlearner.h=120 -Dlearner.F=8 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/PLAIN_BANDIT_b0.5/n1000_s20261023 20261023 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/PLAIN_BANDIT_b0.5/n1000_s1155279005 1155279005 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/PLAIN_BANDIT_b0.5/n1000_s1959278633 1959278633 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F2_b0.5/n1000_s20261023 20261023 -Dlearner.h=30 -Dlearner.F=2 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F2_b0.5/n1000_s1155279005 1155279005 -Dlearner.h=30 -Dlearner.F=2 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F2_b0.5/n1000_s1959278633 1959278633 -Dlearner.h=30 -Dlearner.F=2 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F4_b0.5/n1000_s20261023 20261023 -Dlearner.h=30 -Dlearner.F=4 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F4_b0.5/n1000_s1155279005 1155279005 -Dlearner.h=30 -Dlearner.F=4 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F4_b0.5/n1000_s1959278633 1959278633 -Dlearner.h=30 -Dlearner.F=4 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F8_b0.5/n1000_s20261023 20261023 -Dlearner.h=30 -Dlearner.F=8 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F8_b0.5/n1000_s1155279005 1155279005 -Dlearner.h=30 -Dlearner.F=8 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F8_b0.5/n1000_s1959278633 1959278633 -Dlearner.h=30 -Dlearner.F=8 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F2_b0.5/n1000_s20261023 20261023 -Dlearner.h=60 -Dlearner.F=2 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F2_b0.5/n1000_s1155279005 1155279005 -Dlearner.h=60 -Dlearner.F=2 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F2_b0.5/n1000_s1959278633 1959278633 -Dlearner.h=60 -Dlearner.F=2 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F4_b0.5/n1000_s20261023 20261023 -Dlearner.h=60 -Dlearner.F=4 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F4_b0.5/n1000_s1155279005 1155279005 -Dlearner.h=60 -Dlearner.F=4 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F4_b0.5/n1000_s1959278633 1959278633 -Dlearner.h=60 -Dlearner.F=4 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F8_b0.5/n1000_s20261023 20261023 -Dlearner.h=60 -Dlearner.F=8 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F8_b0.5/n1000_s1155279005 1155279005 -Dlearner.h=60 -Dlearner.F=8 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F8_b0.5/n1000_s1959278633 1959278633 -Dlearner.h=60 -Dlearner.F=8 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F2_b0.5/n1000_s20261023 20261023 -Dlearner.h=120 -Dlearner.F=2 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F2_b0.5/n1000_s1155279005 1155279005 -Dlearner.h=120 -Dlearner.F=2 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F2_b0.5/n1000_s1959278633 1959278633 -Dlearner.h=120 -Dlearner.F=2 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F4_b0.5/n1000_s20261023 20261023 -Dlearner.h=120 -Dlearner.F=4 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F4_b0.5/n1000_s1155279005 1155279005 -Dlearner.h=120 -Dlearner.F=4 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F4_b0.5/n1000_s1959278633 1959278633 -Dlearner.h=120 -Dlearner.F=4 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F8_b0.5/n1000_s20261023 20261023 -Dlearner.h=120 -Dlearner.F=8 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F8_b0.5/n1000_s1155279005 1155279005 -Dlearner.h=120 -Dlearner.F=8 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F8_b0.5/n1000_s1959278633 1959278633 -Dlearner.h=120 -Dlearner.F=8 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/PLAIN_BANDIT_b1/n1000_s20261023 20261023 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/PLAIN_BANDIT_b1/n1000_s1155279005 1155279005 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/PLAIN_BANDIT_b1/n1000_s1959278633 1959278633 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F2_b1/n1000_s20261023 20261023 -Dlearner.h=30 -Dlearner.F=2 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F2_b1/n1000_s1155279005 1155279005 -Dlearner.h=30 -Dlearner.F=2 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F2_b1/n1000_s1959278633 1959278633 -Dlearner.h=30 -Dlearner.F=2 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F4_b1/n1000_s20261023 20261023 -Dlearner.h=30 -Dlearner.F=4 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F4_b1/n1000_s1155279005 1155279005 -Dlearner.h=30 -Dlearner.F=4 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F4_b1/n1000_s1959278633 1959278633 -Dlearner.h=30 -Dlearner.F=4 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F8_b1/n1000_s20261023 20261023 -Dlearner.h=30 -Dlearner.F=8 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F8_b1/n1000_s1155279005 1155279005 -Dlearner.h=30 -Dlearner.F=8 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F8_b1/n1000_s1959278633 1959278633 -Dlearner.h=30 -Dlearner.F=8 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F2_b1/n1000_s20261023 20261023 -Dlearner.h=60 -Dlearner.F=2 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F2_b1/n1000_s1155279005 1155279005 -Dlearner.h=60 -Dlearner.F=2 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F2_b1/n1000_s1959278633 1959278633 -Dlearner.h=60 -Dlearner.F=2 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F4_b1/n1000_s20261023 20261023 -Dlearner.h=60 -Dlearner.F=4 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F4_b1/n1000_s1155279005 1155279005 -Dlearner.h=60 -Dlearner.F=4 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F4_b1/n1000_s1959278633 1959278633 -Dlearner.h=60 -Dlearner.F=4 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F8_b1/n1000_s20261023 20261023 -Dlearner.h=60 -Dlearner.F=8 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F8_b1/n1000_s1155279005 1155279005 -Dlearner.h=60 -Dlearner.F=8 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F8_b1/n1000_s1959278633 1959278633 -Dlearner.h=60 -Dlearner.F=8 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F2_b1/n1000_s20261023 20261023 -Dlearner.h=120 -Dlearner.F=2 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F2_b1/n1000_s1155279005 1155279005 -Dlearner.h=120 -Dlearner.F=2 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F2_b1/n1000_s1959278633 1959278633 -Dlearner.h=120 -Dlearner.F=2 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F4_b1/n1000_s20261023 20261023 -Dlearner.h=120 -Dlearner.F=4 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F4_b1/n1000_s1155279005 1155279005 -Dlearner.h=120 -Dlearner.F=4 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F4_b1/n1000_s1959278633 1959278633 -Dlearner.h=120 -Dlearner.F=4 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F8_b1/n1000_s20261023 20261023 -Dlearner.h=120 -Dlearner.F=8 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F8_b1/n1000_s1155279005 1155279005 -Dlearner.h=120 -Dlearner.F=8 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F8_b1/n1000_s1959278633 1959278633 -Dlearner.h=120 -Dlearner.F=8 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/PLAIN_BANDIT_b0.1/n600_s20261023 20261023 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/PLAIN_BANDIT_b0.1/n600_s1155279005 1155279005 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/PLAIN_BANDIT_b0.1/n600_s1959278633 1959278633 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F2_b0.1/n600_s20261023 20261023 -Dlearner.h=30 -Dlearner.F=2 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F2_b0.1/n600_s1155279005 1155279005 -Dlearner.h=30 -Dlearner.F=2 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F2_b0.1/n600_s1959278633 1959278633 -Dlearner.h=30 -Dlearner.F=2 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F4_b0.1/n600_s20261023 20261023 -Dlearner.h=30 -Dlearner.F=4 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F4_b0.1/n600_s1155279005 1155279005 -Dlearner.h=30 -Dlearner.F=4 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F4_b0.1/n600_s1959278633 1959278633 -Dlearner.h=30 -Dlearner.F=4 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F8_b0.1/n600_s20261023 20261023 -Dlearner.h=30 -Dlearner.F=8 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F8_b0.1/n600_s1155279005 1155279005 -Dlearner.h=30 -Dlearner.F=8 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F8_b0.1/n600_s1959278633 1959278633 -Dlearner.h=30 -Dlearner.F=8 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F2_b0.1/n600_s20261023 20261023 -Dlearner.h=60 -Dlearner.F=2 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F2_b0.1/n600_s1155279005 1155279005 -Dlearner.h=60 -Dlearner.F=2 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F2_b0.1/n600_s1959278633 1959278633 -Dlearner.h=60 -Dlearner.F=2 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F4_b0.1/n600_s20261023 20261023 -Dlearner.h=60 -Dlearner.F=4 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F4_b0.1/n600_s1155279005 1155279005 -Dlearner.h=60 -Dlearner.F=4 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F4_b0.1/n600_s1959278633 1959278633 -Dlearner.h=60 -Dlearner.F=4 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F8_b0.1/n600_s20261023 20261023 -Dlearner.h=60 -Dlearner.F=8 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F8_b0.1/n600_s1155279005 1155279005 -Dlearner.h=60 -Dlearner.F=8 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F8_b0.1/n600_s1959278633 1959278633 -Dlearner.h=60 -Dlearner.F=8 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F2_b0.1/n600_s20261023 20261023 -Dlearner.h=120 -Dlearner.F=2 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F2_b0.1/n600_s1155279005 1155279005 -Dlearner.h=120 -Dlearner.F=2 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F2_b0.1/n600_s1959278633 1959278633 -Dlearner.h=120 -Dlearner.F=2 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F4_b0.1/n600_s20261023 20261023 -Dlearner.h=120 -Dlearner.F=4 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F4_b0.1/n600_s1155279005 1155279005 -Dlearner.h=120 -Dlearner.F=4 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F4_b0.1/n600_s1959278633 1959278633 -Dlearner.h=120 -Dlearner.F=4 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F8_b0.1/n600_s20261023 20261023 -Dlearner.h=120 -Dlearner.F=8 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F8_b0.1/n600_s1155279005 1155279005 -Dlearner.h=120 -Dlearner.F=8 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F8_b0.1/n600_s1959278633 1959278633 -Dlearner.h=120 -Dlearner.F=8 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/PLAIN_BANDIT_b0.25/n600_s20261023 20261023 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/PLAIN_BANDIT_b0.25/n600_s1155279005 1155279005 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/PLAIN_BANDIT_b0.25/n600_s1959278633 1959278633 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F2_b0.25/n600_s20261023 20261023 -Dlearner.h=30 -Dlearner.F=2 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F2_b0.25/n600_s1155279005 1155279005 -Dlearner.h=30 -Dlearner.F=2 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F2_b0.25/n600_s1959278633 1959278633 -Dlearner.h=30 -Dlearner.F=2 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F4_b0.25/n600_s20261023 20261023 -Dlearner.h=30 -Dlearner.F=4 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F4_b0.25/n600_s1155279005 1155279005 -Dlearner.h=30 -Dlearner.F=4 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F4_b0.25/n600_s1959278633 1959278633 -Dlearner.h=30 -Dlearner.F=4 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F8_b0.25/n600_s20261023 20261023 -Dlearner.h=30 -Dlearner.F=8 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F8_b0.25/n600_s1155279005 1155279005 -Dlearner.h=30 -Dlearner.F=8 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F8_b0.25/n600_s1959278633 1959278633 -Dlearner.h=30 -Dlearner.F=8 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F2_b0.25/n600_s20261023 20261023 -Dlearner.h=60 -Dlearner.F=2 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F2_b0.25/n600_s1155279005 1155279005 -Dlearner.h=60 -Dlearner.F=2 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F2_b0.25/n600_s1959278633 1959278633 -Dlearner.h=60 -Dlearner.F=2 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F4_b0.25/n600_s20261023 20261023 -Dlearner.h=60 -Dlearner.F=4 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F4_b0.25/n600_s1155279005 1155279005 -Dlearner.h=60 -Dlearner.F=4 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F4_b0.25/n600_s1959278633 1959278633 -Dlearner.h=60 -Dlearner.F=4 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F8_b0.25/n600_s20261023 20261023 -Dlearner.h=60 -Dlearner.F=8 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F8_b0.25/n600_s1155279005 1155279005 -Dlearner.h=60 -Dlearner.F=8 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F8_b0.25/n600_s1959278633 1959278633 -Dlearner.h=60 -Dlearner.F=8 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F2_b0.25/n600_s20261023 20261023 -Dlearner.h=120 -Dlearner.F=2 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F2_b0.25/n600_s1155279005 1155279005 -Dlearner.h=120 -Dlearner.F=2 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F2_b0.25/n600_s1959278633 1959278633 -Dlearner.h=120 -Dlearner.F=2 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F4_b0.25/n600_s20261023 20261023 -Dlearner.h=120 -Dlearner.F=4 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F4_b0.25/n600_s1155279005 1155279005 -Dlearner.h=120 -Dlearner.F=4 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F4_b0.25/n600_s1959278633 1959278633 -Dlearner.h=120 -Dlearner.F=4 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F8_b0.25/n600_s20261023 20261023 -Dlearner.h=120 -Dlearner.F=8 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F8_b0.25/n600_s1155279005 1155279005 -Dlearner.h=120 -Dlearner.F=8 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F8_b0.25/n600_s1959278633 1959278633 -Dlearner.h=120 -Dlearner.F=8 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/PLAIN_BANDIT_b0.5/n600_s20261023 20261023 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/PLAIN_BANDIT_b0.5/n600_s1155279005 1155279005 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/PLAIN_BANDIT_b0.5/n600_s1959278633 1959278633 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F2_b0.5/n600_s20261023 20261023 -Dlearner.h=30 -Dlearner.F=2 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F2_b0.5/n600_s1155279005 1155279005 -Dlearner.h=30 -Dlearner.F=2 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F2_b0.5/n600_s1959278633 1959278633 -Dlearner.h=30 -Dlearner.F=2 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F4_b0.5/n600_s20261023 20261023 -Dlearner.h=30 -Dlearner.F=4 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F4_b0.5/n600_s1155279005 1155279005 -Dlearner.h=30 -Dlearner.F=4 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F4_b0.5/n600_s1959278633 1959278633 -Dlearner.h=30 -Dlearner.F=4 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F8_b0.5/n600_s20261023 20261023 -Dlearner.h=30 -Dlearner.F=8 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F8_b0.5/n600_s1155279005 1155279005 -Dlearner.h=30 -Dlearner.F=8 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F8_b0.5/n600_s1959278633 1959278633 -Dlearner.h=30 -Dlearner.F=8 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F2_b0.5/n600_s20261023 20261023 -Dlearner.h=60 -Dlearner.F=2 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F2_b0.5/n600_s1155279005 1155279005 -Dlearner.h=60 -Dlearner.F=2 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F2_b0.5/n600_s1959278633 1959278633 -Dlearner.h=60 -Dlearner.F=2 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F4_b0.5/n600_s20261023 20261023 -Dlearner.h=60 -Dlearner.F=4 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F4_b0.5/n600_s1155279005 1155279005 -Dlearner.h=60 -Dlearner.F=4 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F4_b0.5/n600_s1959278633 1959278633 -Dlearner.h=60 -Dlearner.F=4 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F8_b0.5/n600_s20261023 20261023 -Dlearner.h=60 -Dlearner.F=8 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F8_b0.5/n600_s1155279005 1155279005 -Dlearner.h=60 -Dlearner.F=8 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F8_b0.5/n600_s1959278633 1959278633 -Dlearner.h=60 -Dlearner.F=8 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F2_b0.5/n600_s20261023 20261023 -Dlearner.h=120 -Dlearner.F=2 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F2_b0.5/n600_s1155279005 1155279005 -Dlearner.h=120 -Dlearner.F=2 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F2_b0.5/n600_s1959278633 1959278633 -Dlearner.h=120 -Dlearner.F=2 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F4_b0.5/n600_s20261023 20261023 -Dlearner.h=120 -Dlearner.F=4 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F4_b0.5/n600_s1155279005 1155279005 -Dlearner.h=120 -Dlearner.F=4 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F4_b0.5/n600_s1959278633 1959278633 -Dlearner.h=120 -Dlearner.F=4 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F8_b0.5/n600_s20261023 20261023 -Dlearner.h=120 -Dlearner.F=8 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F8_b0.5/n600_s1155279005 1155279005 -Dlearner.h=120 -Dlearner.F=8 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F8_b0.5/n600_s1959278633 1959278633 -Dlearner.h=120 -Dlearner.F=8 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/PLAIN_BANDIT_b1/n600_s20261023 20261023 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/PLAIN_BANDIT_b1/n600_s1155279005 1155279005 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/PLAIN_BANDIT_b1/n600_s1959278633 1959278633 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F2_b1/n600_s20261023 20261023 -Dlearner.h=30 -Dlearner.F=2 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F2_b1/n600_s1155279005 1155279005 -Dlearner.h=30 -Dlearner.F=2 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F2_b1/n600_s1959278633 1959278633 -Dlearner.h=30 -Dlearner.F=2 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F4_b1/n600_s20261023 20261023 -Dlearner.h=30 -Dlearner.F=4 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F4_b1/n600_s1155279005 1155279005 -Dlearner.h=30 -Dlearner.F=4 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F4_b1/n600_s1959278633 1959278633 -Dlearner.h=30 -Dlearner.F=4 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F8_b1/n600_s20261023 20261023 -Dlearner.h=30 -Dlearner.F=8 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F8_b1/n600_s1155279005 1155279005 -Dlearner.h=30 -Dlearner.F=8 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F8_b1/n600_s1959278633 1959278633 -Dlearner.h=30 -Dlearner.F=8 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F2_b1/n600_s20261023 20261023 -Dlearner.h=60 -Dlearner.F=2 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F2_b1/n600_s1155279005 1155279005 -Dlearner.h=60 -Dlearner.F=2 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F2_b1/n600_s1959278633 1959278633 -Dlearner.h=60 -Dlearner.F=2 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F4_b1/n600_s20261023 20261023 -Dlearner.h=60 -Dlearner.F=4 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F4_b1/n600_s1155279005 1155279005 -Dlearner.h=60 -Dlearner.F=4 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F4_b1/n600_s1959278633 1959278633 -Dlearner.h=60 -Dlearner.F=4 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F8_b1/n600_s20261023 20261023 -Dlearner.h=60 -Dlearner.F=8 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F8_b1/n600_s1155279005 1155279005 -Dlearner.h=60 -Dlearner.F=8 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F8_b1/n600_s1959278633 1959278633 -Dlearner.h=60 -Dlearner.F=8 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F2_b1/n600_s20261023 20261023 -Dlearner.h=120 -Dlearner.F=2 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F2_b1/n600_s1155279005 1155279005 -Dlearner.h=120 -Dlearner.F=2 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F2_b1/n600_s1959278633 1959278633 -Dlearner.h=120 -Dlearner.F=2 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F4_b1/n600_s20261023 20261023 -Dlearner.h=120 -Dlearner.F=4 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F4_b1/n600_s1155279005 1155279005 -Dlearner.h=120 -Dlearner.F=4 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F4_b1/n600_s1959278633 1959278633 -Dlearner.h=120 -Dlearner.F=4 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F8_b1/n600_s20261023 20261023 -Dlearner.h=120 -Dlearner.F=8 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F8_b1/n600_s1155279005 1155279005 -Dlearner.h=120 -Dlearner.F=8 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F8_b1/n600_s1959278633 1959278633 -Dlearner.h=120 -Dlearner.F=8 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/PLAIN_BANDIT_b0.1/n200_s20261023 20261023 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/PLAIN_BANDIT_b0.1/n200_s1155279005 1155279005 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/PLAIN_BANDIT_b0.1/n200_s1959278633 1959278633 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F2_b0.1/n200_s20261023 20261023 -Dlearner.h=30 -Dlearner.F=2 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F2_b0.1/n200_s1155279005 1155279005 -Dlearner.h=30 -Dlearner.F=2 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F2_b0.1/n200_s1959278633 1959278633 -Dlearner.h=30 -Dlearner.F=2 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F4_b0.1/n200_s20261023 20261023 -Dlearner.h=30 -Dlearner.F=4 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F4_b0.1/n200_s1155279005 1155279005 -Dlearner.h=30 -Dlearner.F=4 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F4_b0.1/n200_s1959278633 1959278633 -Dlearner.h=30 -Dlearner.F=4 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F8_b0.1/n200_s20261023 20261023 -Dlearner.h=30 -Dlearner.F=8 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F8_b0.1/n200_s1155279005 1155279005 -Dlearner.h=30 -Dlearner.F=8 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F8_b0.1/n200_s1959278633 1959278633 -Dlearner.h=30 -Dlearner.F=8 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F2_b0.1/n200_s20261023 20261023 -Dlearner.h=60 -Dlearner.F=2 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F2_b0.1/n200_s1155279005 1155279005 -Dlearner.h=60 -Dlearner.F=2 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F2_b0.1/n200_s1959278633 1959278633 -Dlearner.h=60 -Dlearner.F=2 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F4_b0.1/n200_s20261023 20261023 -Dlearner.h=60 -Dlearner.F=4 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F4_b0.1/n200_s1155279005 1155279005 -Dlearner.h=60 -Dlearner.F=4 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F4_b0.1/n200_s1959278633 1959278633 -Dlearner.h=60 -Dlearner.F=4 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F8_b0.1/n200_s20261023 20261023 -Dlearner.h=60 -Dlearner.F=8 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F8_b0.1/n200_s1155279005 1155279005 -Dlearner.h=60 -Dlearner.F=8 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F8_b0.1/n200_s1959278633 1959278633 -Dlearner.h=60 -Dlearner.F=8 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F2_b0.1/n200_s20261023 20261023 -Dlearner.h=120 -Dlearner.F=2 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F2_b0.1/n200_s1155279005 1155279005 -Dlearner.h=120 -Dlearner.F=2 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F2_b0.1/n200_s1959278633 1959278633 -Dlearner.h=120 -Dlearner.F=2 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F4_b0.1/n200_s20261023 20261023 -Dlearner.h=120 -Dlearner.F=4 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F4_b0.1/n200_s1155279005 1155279005 -Dlearner.h=120 -Dlearner.F=4 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F4_b0.1/n200_s1959278633 1959278633 -Dlearner.h=120 -Dlearner.F=4 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F8_b0.1/n200_s20261023 20261023 -Dlearner.h=120 -Dlearner.F=8 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F8_b0.1/n200_s1155279005 1155279005 -Dlearner.h=120 -Dlearner.F=8 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F8_b0.1/n200_s1959278633 1959278633 -Dlearner.h=120 -Dlearner.F=8 -Dlearner.beta=0.1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/PLAIN_BANDIT_b0.25/n200_s20261023 20261023 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/PLAIN_BANDIT_b0.25/n200_s1155279005 1155279005 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/PLAIN_BANDIT_b0.25/n200_s1959278633 1959278633 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F2_b0.25/n200_s20261023 20261023 -Dlearner.h=30 -Dlearner.F=2 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F2_b0.25/n200_s1155279005 1155279005 -Dlearner.h=30 -Dlearner.F=2 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F2_b0.25/n200_s1959278633 1959278633 -Dlearner.h=30 -Dlearner.F=2 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F4_b0.25/n200_s20261023 20261023 -Dlearner.h=30 -Dlearner.F=4 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F4_b0.25/n200_s1155279005 1155279005 -Dlearner.h=30 -Dlearner.F=4 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F4_b0.25/n200_s1959278633 1959278633 -Dlearner.h=30 -Dlearner.F=4 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F8_b0.25/n200_s20261023 20261023 -Dlearner.h=30 -Dlearner.F=8 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F8_b0.25/n200_s1155279005 1155279005 -Dlearner.h=30 -Dlearner.F=8 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F8_b0.25/n200_s1959278633 1959278633 -Dlearner.h=30 -Dlearner.F=8 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F2_b0.25/n200_s20261023 20261023 -Dlearner.h=60 -Dlearner.F=2 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F2_b0.25/n200_s1155279005 1155279005 -Dlearner.h=60 -Dlearner.F=2 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F2_b0.25/n200_s1959278633 1959278633 -Dlearner.h=60 -Dlearner.F=2 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F4_b0.25/n200_s20261023 20261023 -Dlearner.h=60 -Dlearner.F=4 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F4_b0.25/n200_s1155279005 1155279005 -Dlearner.h=60 -Dlearner.F=4 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F4_b0.25/n200_s1959278633 1959278633 -Dlearner.h=60 -Dlearner.F=4 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F8_b0.25/n200_s20261023 20261023 -Dlearner.h=60 -Dlearner.F=8 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F8_b0.25/n200_s1155279005 1155279005 -Dlearner.h=60 -Dlearner.F=8 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F8_b0.25/n200_s1959278633 1959278633 -Dlearner.h=60 -Dlearner.F=8 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F2_b0.25/n200_s20261023 20261023 -Dlearner.h=120 -Dlearner.F=2 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F2_b0.25/n200_s1155279005 1155279005 -Dlearner.h=120 -Dlearner.F=2 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F2_b0.25/n200_s1959278633 1959278633 -Dlearner.h=120 -Dlearner.F=2 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F4_b0.25/n200_s20261023 20261023 -Dlearner.h=120 -Dlearner.F=4 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F4_b0.25/n200_s1155279005 1155279005 -Dlearner.h=120 -Dlearner.F=4 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F4_b0.25/n200_s1959278633 1959278633 -Dlearner.h=120 -Dlearner.F=4 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F8_b0.25/n200_s20261023 20261023 -Dlearner.h=120 -Dlearner.F=8 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F8_b0.25/n200_s1155279005 1155279005 -Dlearner.h=120 -Dlearner.F=8 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F8_b0.25/n200_s1959278633 1959278633 -Dlearner.h=120 -Dlearner.F=8 -Dlearner.beta=0.25
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/PLAIN_BANDIT_b0.5/n200_s20261023 20261023 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/PLAIN_BANDIT_b0.5/n200_s1155279005 1155279005 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/PLAIN_BANDIT_b0.5/n200_s1959278633 1959278633 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F2_b0.5/n200_s20261023 20261023 -Dlearner.h=30 -Dlearner.F=2 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F2_b0.5/n200_s1155279005 1155279005 -Dlearner.h=30 -Dlearner.F=2 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F2_b0.5/n200_s1959278633 1959278633 -Dlearner.h=30 -Dlearner.F=2 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F4_b0.5/n200_s20261023 20261023 -Dlearner.h=30 -Dlearner.F=4 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F4_b0.5/n200_s1155279005 1155279005 -Dlearner.h=30 -Dlearner.F=4 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F4_b0.5/n200_s1959278633 1959278633 -Dlearner.h=30 -Dlearner.F=4 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F8_b0.5/n200_s20261023 20261023 -Dlearner.h=30 -Dlearner.F=8 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F8_b0.5/n200_s1155279005 1155279005 -Dlearner.h=30 -Dlearner.F=8 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F8_b0.5/n200_s1959278633 1959278633 -Dlearner.h=30 -Dlearner.F=8 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F2_b0.5/n200_s20261023 20261023 -Dlearner.h=60 -Dlearner.F=2 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F2_b0.5/n200_s1155279005 1155279005 -Dlearner.h=60 -Dlearner.F=2 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F2_b0.5/n200_s1959278633 1959278633 -Dlearner.h=60 -Dlearner.F=2 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F4_b0.5/n200_s20261023 20261023 -Dlearner.h=60 -Dlearner.F=4 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F4_b0.5/n200_s1155279005 1155279005 -Dlearner.h=60 -Dlearner.F=4 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F4_b0.5/n200_s1959278633 1959278633 -Dlearner.h=60 -Dlearner.F=4 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F8_b0.5/n200_s20261023 20261023 -Dlearner.h=60 -Dlearner.F=8 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F8_b0.5/n200_s1155279005 1155279005 -Dlearner.h=60 -Dlearner.F=8 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F8_b0.5/n200_s1959278633 1959278633 -Dlearner.h=60 -Dlearner.F=8 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F2_b0.5/n200_s20261023 20261023 -Dlearner.h=120 -Dlearner.F=2 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F2_b0.5/n200_s1155279005 1155279005 -Dlearner.h=120 -Dlearner.F=2 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F2_b0.5/n200_s1959278633 1959278633 -Dlearner.h=120 -Dlearner.F=2 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F4_b0.5/n200_s20261023 20261023 -Dlearner.h=120 -Dlearner.F=4 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F4_b0.5/n200_s1155279005 1155279005 -Dlearner.h=120 -Dlearner.F=4 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F4_b0.5/n200_s1959278633 1959278633 -Dlearner.h=120 -Dlearner.F=4 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F8_b0.5/n200_s20261023 20261023 -Dlearner.h=120 -Dlearner.F=8 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F8_b0.5/n200_s1155279005 1155279005 -Dlearner.h=120 -Dlearner.F=8 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F8_b0.5/n200_s1959278633 1959278633 -Dlearner.h=120 -Dlearner.F=8 -Dlearner.beta=0.5
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/PLAIN_BANDIT_b1/n200_s20261023 20261023 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/PLAIN_BANDIT_b1/n200_s1155279005 1155279005 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/PLAIN_BANDIT_b1/n200_s1959278633 1959278633 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F2_b1/n200_s20261023 20261023 -Dlearner.h=30 -Dlearner.F=2 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F2_b1/n200_s1155279005 1155279005 -Dlearner.h=30 -Dlearner.F=2 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F2_b1/n200_s1959278633 1959278633 -Dlearner.h=30 -Dlearner.F=2 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F4_b1/n200_s20261023 20261023 -Dlearner.h=30 -Dlearner.F=4 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F4_b1/n200_s1155279005 1155279005 -Dlearner.h=30 -Dlearner.F=4 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F4_b1/n200_s1959278633 1959278633 -Dlearner.h=30 -Dlearner.F=4 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F8_b1/n200_s20261023 20261023 -Dlearner.h=30 -Dlearner.F=8 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F8_b1/n200_s1155279005 1155279005 -Dlearner.h=30 -Dlearner.F=8 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h30_F8_b1/n200_s1959278633 1959278633 -Dlearner.h=30 -Dlearner.F=8 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F2_b1/n200_s20261023 20261023 -Dlearner.h=60 -Dlearner.F=2 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F2_b1/n200_s1155279005 1155279005 -Dlearner.h=60 -Dlearner.F=2 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F2_b1/n200_s1959278633 1959278633 -Dlearner.h=60 -Dlearner.F=2 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F4_b1/n200_s20261023 20261023 -Dlearner.h=60 -Dlearner.F=4 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F4_b1/n200_s1155279005 1155279005 -Dlearner.h=60 -Dlearner.F=4 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F4_b1/n200_s1959278633 1959278633 -Dlearner.h=60 -Dlearner.F=4 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F8_b1/n200_s20261023 20261023 -Dlearner.h=60 -Dlearner.F=8 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F8_b1/n200_s1155279005 1155279005 -Dlearner.h=60 -Dlearner.F=8 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h60_F8_b1/n200_s1959278633 1959278633 -Dlearner.h=60 -Dlearner.F=8 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F2_b1/n200_s20261023 20261023 -Dlearner.h=120 -Dlearner.F=2 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F2_b1/n200_s1155279005 1155279005 -Dlearner.h=120 -Dlearner.F=2 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F2_b1/n200_s1959278633 1959278633 -Dlearner.h=120 -Dlearner.F=2 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F4_b1/n200_s20261023 20261023 -Dlearner.h=120 -Dlearner.F=4 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F4_b1/n200_s1155279005 1155279005 -Dlearner.h=120 -Dlearner.F=4 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F4_b1/n200_s1959278633 1959278633 -Dlearner.h=120 -Dlearner.F=4 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F8_b1/n200_s20261023 20261023 -Dlearner.h=120 -Dlearner.F=8 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F8_b1/n200_s1155279005 1155279005 -Dlearner.h=120 -Dlearner.F=8 -Dlearner.beta=1
+/Users/ayberkkarataban/CMPE583/term_project/runs/T1_tuning/FADING_BANDIT_h120_F8_b1/n200_s1959278633 1959278633 -Dlearner.h=120 -Dlearner.F=8 -Dlearner.beta=1

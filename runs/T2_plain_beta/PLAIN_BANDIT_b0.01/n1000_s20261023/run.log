@@ -1,0 +1,45 @@
+Simulation started at 23/11/2026 10:29:42
+Simulation seed: 20261023
+----------------------------------------------------------------------
+Output folder is available; cleaning 'out'
+Scenario started at 23/11/2026 10:29:42
+Scenario: DEFAULT_SCENARIO - Policy: PLAIN_BANDIT - #iteration: 1
+Duration: 30.0 min (warm up period: 5.0 min) - #devices: 1000
+Creating tasks...Done, 
+Creating device locations...Done.
+Learner PLAIN_BANDIT: BETA=0.01, task length range 8000.0-20000.0 MI
+SimManager is starting...Done.
+.........10.........20.........30.........40.........50.........60.........70.........80.........90.........100
+AUGMENTED_REALITY
+# of tasks (Edge/Cloud): 152532(48634/174)
+# of failed tasks (Edge/Cloud): 44532(156/17)
+# of completed tasks (Edge/Cloud): 108000(48478/157)
+---------------------------------------
+HEALTH_APP
+# of tasks (Edge/Cloud): 98165(59582/296)
+# of failed tasks (Edge/Cloud): 189(156/30)
+# of completed tasks (Edge/Cloud): 97976(59426/266)
+---------------------------------------
+INFOTAINMENT_APP
+# of tasks (Edge/Cloud): 59766(22655/31)
+# of failed tasks (Edge/Cloud): 402(80/2)
+# of completed tasks (Edge/Cloud): 59364(22575/29)
+---------------------------------------
+# of tasks (Edge/Cloud/Mobile): 310463(130871/501/179091)
+# of failed tasks (Edge/Cloud/Mobile): 45123(392/49/44682)
+# of completed tasks (Edge/Cloud/Mobile): 265340(130479/452/134409)
+# of uncompleted tasks (Edge/Cloud/Mobile): 1813(84/0/1729)
+# of failed tasks due to vm capacity (Edge/Cloud/Mobile): 44682(0/0/44682)
+# of failed tasks due to Mobility/WLAN Range/Network(WLAN/MAN/WAN/GSM): 393/0/48(0/0/48/0)
+percentage of failed tasks: 14.534099%
+average service time: 8.588414 seconds. (on Edge: 0.996810, on Cloud: 4.421627, on Mobile: 15.972058)
+average processing time: 8.446876 seconds. (on Edge: 0.722845, on Cloud: 0.419154, on Mobile: 15.972058)
+average network delay: 0.286836 seconds. (LAN delay: 0.254340, MAN delay: 0.022195, WAN delay: 4.002473, GSM delay: 0.000000)
+average server utilization Edge/Cloud/Mobile: 2.090391/0.035284/25.493418
+average cost: 0.0$
+average overhead: 503.49847485851774 ns
+average QoE (for all): 0.0%
+average QoE (for executed): 0.0%
+Scenario finished at 23/11/2026 10:56:21. It took 26 Minutes 38 Seconds
+----------------------------------------------------------------------
+Simulation finished at 23/11/2026 10:56:21. It took 26 Minutes 38 Seconds

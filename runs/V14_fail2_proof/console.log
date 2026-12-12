@@ -1,0 +1,6 @@
+start: 2026-11-05 10:29:43
+2026-11-05 10:48:23 exit=0 /Users/ayberkkarataban/CMPE583/term_project/runs/V14_fail2_proof/PLAIN_BANDIT_n1000_s1215800529
+2026-11-05 10:48:36 exit=0 /Users/ayberkkarataban/CMPE583/term_project/runs/V14_fail2_proof/PLAIN_BANDIT_n1000_s245858420
+2026-11-05 10:50:24 exit=0 /Users/ayberkkarataban/CMPE583/term_project/runs/V14_fail2_proof/FADING_BANDIT_n1000_s1215800529
+2026-11-05 10:52:39 exit=0 /Users/ayberkkarataban/CMPE583/term_project/runs/V14_fail2_proof/FADING_BANDIT_n1000_s245858420
+end: 2026-11-05 10:52:39

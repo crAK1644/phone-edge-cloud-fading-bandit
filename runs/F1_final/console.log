@@ -1,0 +1,14 @@
+launch: 2026-10-27 10:11:26
+stopped: 2026-10-27 10:30:02 by the user's request (battery); 1 run finished, 7 interrupted; resume with the same command (LOG.md R-4)
+restart 1: 2026-10-27 13:24:31
+pause 1 (java runs frozen with SIGSTOP): 2026-10-27 18:21:55
+continue 1 (java runs unfrozen with SIGCONT): 2026-10-28 01:03:49
+pause 2 (java runs frozen with SIGSTOP by the 07:30 timer): 2026-10-28 07:30:07
+restart 2: 2026-10-29 00:44:00
+pause 3 (java runs frozen with SIGSTOP by the 09:00 timer): 2026-10-29 09:00:18
+continue 2 (java runs unfrozen with SIGCONT): 2026-10-30 00:54:11
+pause 4 (java runs frozen with SIGSTOP by the 09:00 timer): 2026-10-30 09:00:01
+restart 3: 2026-11-05 00:58:52
+all runs finished: 1000 recorded, 0 failed
+final.sh exit=0
+end: 2026-11-05 08:05:11

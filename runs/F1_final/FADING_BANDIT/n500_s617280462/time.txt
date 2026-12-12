@@ -1,0 +1,18 @@
+      523.21 real       502.70 user         4.60 sys
+           351485952  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               67324  page reclaims
+                   2  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   6  signals received
+                 121  voluntary context switches
+              433632  involuntary context switches
+        877545345490  instructions retired
+       1015007050650  cycles elapsed
+           382354608  peak memory footprint

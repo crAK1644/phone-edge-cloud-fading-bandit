@@ -1,0 +1,18 @@
+     1718.34 real      1661.72 user        16.04 sys
+           401195008  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              188791  page reclaims
+                   4  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   4  signals received
+                 176  voluntary context switches
+             1326107  involuntary context switches
+       3119286214449  instructions retired
+       3139504292898  cycles elapsed
+           496420040  peak memory footprint

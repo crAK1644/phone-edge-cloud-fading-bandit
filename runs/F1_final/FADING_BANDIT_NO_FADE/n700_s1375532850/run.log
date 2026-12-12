@@ -1,0 +1,45 @@
+Simulation started at 30/10/2026 01:17:34
+Simulation seed: 1375532850
+----------------------------------------------------------------------
+Output folder is available; cleaning 'out'
+Scenario started at 30/10/2026 01:17:34
+Scenario: DEFAULT_SCENARIO - Policy: FADING_BANDIT_NO_FADE - #iteration: 1
+Duration: 30.0 min (warm up period: 5.0 min) - #devices: 700
+Creating tasks...Done, 
+Creating device locations...Done.
+Learner FADING_BANDIT_NO_FADE: h=Infinity s, F=4.0, BETA=0.1, failures=true, pages per place=true
+SimManager is starting...Done.
+.........10.........20.........30.........40.........50.........60.........70.........80.........90.........100
+AUGMENTED_REALITY
+# of tasks (Edge/Cloud): 102369(88887/13225)
+# of failed tasks (Edge/Cloud): 2452(1419/992)
+# of completed tasks (Edge/Cloud): 99917(87468/12233)
+---------------------------------------
+HEALTH_APP
+# of tasks (Edge/Cloud): 77327(53327/19777)
+# of failed tasks (Edge/Cloud): 1350(397/953)
+# of completed tasks (Edge/Cloud): 75977(52930/18824)
+---------------------------------------
+INFOTAINMENT_APP
+# of tasks (Edge/Cloud): 38909(30448/5045)
+# of failed tasks (Edge/Cloud): 902(483/397)
+# of completed tasks (Edge/Cloud): 38007(29965/4648)
+---------------------------------------
+# of tasks (Edge/Cloud/Mobile): 218605(172662/38047/7896)
+# of failed tasks (Edge/Cloud/Mobile): 4704(2299/2342/63)
+# of completed tasks (Edge/Cloud/Mobile): 213901(170363/35705/7833)
+# of uncompleted tasks (Edge/Cloud/Mobile): 977(764/61/152)
+# of failed tasks due to vm capacity (Edge/Cloud/Mobile): 63(0/0/63)
+# of failed tasks due to Mobility/WLAN Range/Network(WLAN/MAN/WAN/GSM): 2970/0/1671(0/0/1671/0)
+percentage of failed tasks: 2.151826%
+average service time: 4.419252 seconds. (on Edge: 4.089337, on Cloud: 5.642376, on Mobile: 6.019350)
+average processing time: 3.145485 seconds. (on Edge: 3.644550, on Cloud: 0.133775, on Mobile: 6.019350)
+average network delay: 1.322184 seconds. (LAN delay: 0.421827, MAN delay: 0.024785, WAN delay: 5.508601, GSM delay: 0.000000)
+average server utilization Edge/Cloud/Mobile: 15.579879/0.665719/1.000248
+average cost: 0.0$
+average overhead: 1404.3836005580843 ns
+average QoE (for all): 0.0%
+average QoE (for executed): 0.0%
+Scenario finished at 30/10/2026 01:43:15. It took 25 Minutes 40 Seconds
+----------------------------------------------------------------------
+Simulation finished at 30/10/2026 01:43:15. It took 25 Minutes 40 Seconds

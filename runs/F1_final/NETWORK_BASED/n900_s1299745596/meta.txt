@@ -1,0 +1,8 @@
+policy=NETWORK_BASED
+phones=900
+seed=1299745596
+java=openjdk version "21.0.13.0.2" 2026-10-22
+environment_sha256=dd36e83b7ec136426f9da6c872149c847768eba99da52faca250f33b19f05a79
+start=2026-10-30 03:25:46
+end=2026-10-30 03:54:49
+exit=0

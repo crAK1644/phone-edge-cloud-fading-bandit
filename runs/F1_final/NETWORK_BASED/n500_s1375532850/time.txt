@@ -1,0 +1,18 @@
+      602.04 real       570.25 user         5.58 sys
+           276807680  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               37995  page reclaims
+                   3  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   5  signals received
+                 118  voluntary context switches
+              514620  involuntary context switches
+        890112697665  instructions retired
+       1088154336665  cycles elapsed
+           296682528  peak memory footprint

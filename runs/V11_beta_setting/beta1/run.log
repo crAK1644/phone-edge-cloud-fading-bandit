@@ -1,0 +1,205 @@
+Simulation started at 24/10/2026 15:02:44
+Simulation seed: 20261023
+----------------------------------------------------------------------
+Output folder is available; cleaning 'out'
+Scenario started at 24/10/2026 15:02:44
+Scenario: DEFAULT_SCENARIO - Policy: PLAIN_BANDIT - #iteration: 1
+Duration: 30.0 min (warm up period: 5.0 min) - #devices: 200
+Creating tasks...Done, 
+Creating device locations...Done.
+Learner PLAIN_BANDIT: BETA=1.0, task length range 8000.0-20000.0 MI
+SimManager is starting...Done.
+.........10.........20.........30.........40.........50.........60.........70.........80.........90.........100
+AUGMENTED_REALITY
+# of tasks (Edge/Cloud): 30775(15434/5073)
+# of failed tasks (Edge/Cloud): 336(249/64)
+# of completed tasks (Edge/Cloud): 30439(15185/5009)
+---------------------------------------
+HEALTH_APP
+# of tasks (Edge/Cloud): 16993(3207/5396)
+# of failed tasks (Edge/Cloud): 49(31/18)
+# of completed tasks (Edge/Cloud): 16944(3176/5378)
+---------------------------------------
+INFOTAINMENT_APP
+# of tasks (Edge/Cloud): 13119(5598/2656)
+# of failed tasks (Edge/Cloud): 130(79/51)
+# of completed tasks (Edge/Cloud): 12989(5519/2605)
+---------------------------------------
+# of tasks (Edge/Cloud/Mobile): 60887(24239/13125/23523)
+# of failed tasks (Edge/Cloud/Mobile): 515(359/133/23)
+# of completed tasks (Edge/Cloud/Mobile): 60372(23880/12992/23500)
+# of uncompleted tasks (Edge/Cloud/Mobile): 149(80/19/50)
+# of failed tasks due to vm capacity (Edge/Cloud/Mobile): 23(0/0/23)
+# of failed tasks due to Mobility/WLAN Range/Network(WLAN/MAN/WAN/GSM): 478/0/14(0/0/14/0)
+percentage of failed tasks: 0.845829%
+average service time: 3.083364 seconds. (on Edge: 3.943827, on Cloud: 2.914716, on Mobile: 2.302225)
+average processing time: 2.397711 seconds. (on Edge: 3.769219, on Cloud: 0.049521, on Mobile: 2.302225)
+average network delay: 1.122647 seconds. (LAN delay: 0.158093, MAN delay: 0.018579, WAN delay: 2.865195, GSM delay: 0.000000)
+average server utilization Edge/Cloud/Mobile: 2.432065/0.090134/2.867224
+average cost: 0.0$
+average overhead: 72.31118301115181 ns
+average QoE (for all): 0.0%
+average QoE (for executed): 0.0%
+Scenario finished at 24/10/2026 15:03:08. It took 23 Seconds
+----------------------------------------------------------------------
+Scenario started at 24/10/2026 15:03:08
+Scenario: DEFAULT_SCENARIO - Policy: FADING_BANDIT - #iteration: 1
+Duration: 30.0 min (warm up period: 5.0 min) - #devices: 200
+Creating tasks...Done, 
+Creating device locations...Done.
+Learner FADING_BANDIT: h=60.0 s, F=4.0, BETA=1.0, failures=true, pages per place=true
+SimManager is starting...Done.
+.........10.........20.........30.........40.........50.........60.........70.........80.........90.........100
+AUGMENTED_REALITY
+# of tasks (Edge/Cloud): 30771(17871/8996)
+# of failed tasks (Edge/Cloud): 487(181/134)
+# of completed tasks (Edge/Cloud): 30284(17690/8862)
+---------------------------------------
+HEALTH_APP
+# of tasks (Edge/Cloud): 16998(7788/6061)
+# of failed tasks (Edge/Cloud): 57(28/29)
+# of completed tasks (Edge/Cloud): 16941(7760/6032)
+---------------------------------------
+INFOTAINMENT_APP
+# of tasks (Edge/Cloud): 13116(7122/2887)
+# of failed tasks (Edge/Cloud): 124(69/48)
+# of completed tasks (Edge/Cloud): 12992(7053/2839)
+---------------------------------------
+# of tasks (Edge/Cloud/Mobile): 60885(32781/17944/10160)
+# of failed tasks (Edge/Cloud/Mobile): 668(278/211/179)
+# of completed tasks (Edge/Cloud/Mobile): 60217(32503/17733/9981)
+# of uncompleted tasks (Edge/Cloud/Mobile): 151(65/16/70)
+# of failed tasks due to vm capacity (Edge/Cloud/Mobile): 179(0/0/179)
+# of failed tasks due to Mobility/WLAN Range/Network(WLAN/MAN/WAN/GSM): 474/0/15(0/0/15/0)
+percentage of failed tasks: 1.097150%
+average service time: 3.139047 seconds. (on Edge: 2.377374, on Cloud: 3.299527, on Mobile: 5.334309)
+average processing time: 2.110977 seconds. (on Edge: 2.201481, on Cloud: 0.130843, on Mobile: 5.334309)
+average network delay: 1.232329 seconds. (LAN delay: 0.159383, MAN delay: 0.018765, WAN delay: 3.168684, GSM delay: 0.000000)
+average server utilization Edge/Cloud/Mobile: 1.910237/0.364047/3.167960
+average cost: 0.0$
+average overhead: 142.77239057239058 ns
+average QoE (for all): 0.0%
+average QoE (for executed): 0.0%
+Scenario finished at 24/10/2026 15:03:30. It took 22 Seconds
+----------------------------------------------------------------------
+Scenario started at 24/10/2026 15:03:30
+Scenario: DEFAULT_SCENARIO - Policy: FADING_BANDIT_NO_FADE - #iteration: 1
+Duration: 30.0 min (warm up period: 5.0 min) - #devices: 200
+Creating tasks...Done, 
+Creating device locations...Done.
+Learner FADING_BANDIT_NO_FADE: h=Infinity s, F=4.0, BETA=1.0, failures=true, pages per place=true
+SimManager is starting...Done.
+.........10.........20.........30.........40.........50.........60.........70.........80.........90.........100
+AUGMENTED_REALITY
+# of tasks (Edge/Cloud): 30789(22492/7765)
+# of failed tasks (Edge/Cloud): 342(216/118)
+# of completed tasks (Edge/Cloud): 30447(22276/7647)
+---------------------------------------
+HEALTH_APP
+# of tasks (Edge/Cloud): 17005(9614/6899)
+# of failed tasks (Edge/Cloud): 57(32/25)
+# of completed tasks (Edge/Cloud): 16948(9582/6874)
+---------------------------------------
+INFOTAINMENT_APP
+# of tasks (Edge/Cloud): 13126(10513/1985)
+# of failed tasks (Edge/Cloud): 131(96/34)
+# of completed tasks (Edge/Cloud): 12995(10417/1951)
+---------------------------------------
+# of tasks (Edge/Cloud/Mobile): 60920(42619/16649/1652)
+# of failed tasks (Edge/Cloud/Mobile): 530(344/177/9)
+# of completed tasks (Edge/Cloud/Mobile): 60390(42275/16472/1643)
+# of uncompleted tasks (Edge/Cloud/Mobile): 116(86/10/20)
+# of failed tasks due to vm capacity (Edge/Cloud/Mobile): 9(0/0/9)
+# of failed tasks due to Mobility/WLAN Range/Network(WLAN/MAN/WAN/GSM): 520/0/1(0/0/1/0)
+percentage of failed tasks: 0.869993%
+average service time: 2.489808 seconds. (on Edge: 2.326070, on Cloud: 2.779627, on Mobile: 3.797227)
+average processing time: 1.626306 seconds. (on Edge: 2.127191, on Cloud: 0.124258, on Mobile: 3.797227)
+average network delay: 0.887651 seconds. (LAN delay: 0.182061, MAN delay: 0.019010, WAN delay: 2.655369, GSM delay: 0.000000)
+average server utilization Edge/Cloud/Mobile: 2.332238/0.301839/0.707157
+average cost: 0.0$
+average overhead: 97.2440906106369 ns
+average QoE (for all): 0.0%
+average QoE (for executed): 0.0%
+Scenario finished at 24/10/2026 15:03:53. It took 22 Seconds
+----------------------------------------------------------------------
+Scenario started at 24/10/2026 15:03:53
+Scenario: DEFAULT_SCENARIO - Policy: FADING_BANDIT_NO_FAIL - #iteration: 1
+Duration: 30.0 min (warm up period: 5.0 min) - #devices: 200
+Creating tasks...Done, 
+Creating device locations...Done.
+Learner FADING_BANDIT_NO_FAIL: h=60.0 s, F=4.0, BETA=1.0, failures=false, pages per place=true
+SimManager is starting...Done.
+.........10.........20.........30.........40.........50.........60.........70.........80.........90.........100
+AUGMENTED_REALITY
+# of tasks (Edge/Cloud): 30764(17175/8993)
+# of failed tasks (Edge/Cloud): 913(178/139)
+# of completed tasks (Edge/Cloud): 29851(16997/8854)
+---------------------------------------
+HEALTH_APP
+# of tasks (Edge/Cloud): 16998(7811/6052)
+# of failed tasks (Edge/Cloud): 54(29/25)
+# of completed tasks (Edge/Cloud): 16944(7782/6027)
+---------------------------------------
+INFOTAINMENT_APP
+# of tasks (Edge/Cloud): 13107(7247/2829)
+# of failed tasks (Edge/Cloud): 136(63/65)
+# of completed tasks (Edge/Cloud): 12971(7184/2764)
+---------------------------------------
+# of tasks (Edge/Cloud/Mobile): 60869(32233/17874/10762)
+# of failed tasks (Edge/Cloud/Mobile): 1103(270/229/604)
+# of completed tasks (Edge/Cloud/Mobile): 59766(31963/17645/10158)
+# of uncompleted tasks (Edge/Cloud/Mobile): 167(69/27/71)
+# of failed tasks due to vm capacity (Edge/Cloud/Mobile): 604(0/0/604)
+# of failed tasks due to Mobility/WLAN Range/Network(WLAN/MAN/WAN/GSM): 469/0/30(0/0/30/0)
+percentage of failed tasks: 1.812088%
+average service time: 3.189970 seconds. (on Edge: 2.362238, on Cloud: 3.384074, on Mobile: 5.457326)
+average processing time: 2.135933 seconds. (on Edge: 2.185770, on Cloud: 0.133572, on Mobile: 5.457326)
+average network delay: 1.269867 seconds. (LAN delay: 0.159937, MAN delay: 0.018752, WAN delay: 3.250503, GSM delay: 0.000000)
+average server utilization Edge/Cloud/Mobile: 1.841376/0.366221/3.279866
+average cost: 0.0$
+average overhead: 97.42676896285465 ns
+average QoE (for all): 0.0%
+average QoE (for executed): 0.0%
+Scenario finished at 24/10/2026 15:04:12. It took 18 Seconds
+----------------------------------------------------------------------
+Scenario started at 24/10/2026 15:04:12
+Scenario: DEFAULT_SCENARIO - Policy: FADING_BANDIT_NO_WIPE - #iteration: 1
+Duration: 30.0 min (warm up period: 5.0 min) - #devices: 200
+Creating tasks...Done, 
+Creating device locations...Done.
+Learner FADING_BANDIT_NO_WIPE: h=60.0 s, F=4.0, BETA=1.0, failures=true, pages per place=false
+SimManager is starting...Done.
+.........10.........20.........30.........40.........50.........60.........70.........80.........90.........100
+AUGMENTED_REALITY
+# of tasks (Edge/Cloud): 30777(17549/8941)
+# of failed tasks (Edge/Cloud): 531(221/109)
+# of completed tasks (Edge/Cloud): 30246(17328/8832)
+---------------------------------------
+HEALTH_APP
+# of tasks (Edge/Cloud): 16999(7485/6062)
+# of failed tasks (Edge/Cloud): 48(23/25)
+# of completed tasks (Edge/Cloud): 16951(7462/6037)
+---------------------------------------
+INFOTAINMENT_APP
+# of tasks (Edge/Cloud): 13116(7161/2599)
+# of failed tasks (Edge/Cloud): 112(56/51)
+# of completed tasks (Edge/Cloud): 13004(7105/2548)
+---------------------------------------
+# of tasks (Edge/Cloud/Mobile): 60892(32195/17602/11095)
+# of failed tasks (Edge/Cloud/Mobile): 691(300/185/206)
+# of completed tasks (Edge/Cloud/Mobile): 60201(31895/17417/10889)
+# of uncompleted tasks (Edge/Cloud/Mobile): 144(62/19/63)
+# of failed tasks due to vm capacity (Edge/Cloud/Mobile): 206(0/0/206)
+# of failed tasks due to Mobility/WLAN Range/Network(WLAN/MAN/WAN/GSM): 464/0/21(0/0/21/0)
+percentage of failed tasks: 1.134796%
+average service time: 3.189686 seconds. (on Edge: 2.389342, on Cloud: 3.270599, on Mobile: 5.404558)
+average processing time: 2.186461 seconds. (on Edge: 2.210675, on Cloud: 0.130184, on Mobile: 5.404558)
+average network delay: 1.224756 seconds. (LAN delay: 0.162176, MAN delay: 0.018750, WAN delay: 3.140415, GSM delay: 0.000000)
+average server utilization Edge/Cloud/Mobile: 1.886377/0.337124/3.497926
+average cost: 0.0$
+average overhead: 140.31856401497734 ns
+average QoE (for all): 0.0%
+average QoE (for executed): 0.0%
+Scenario finished at 24/10/2026 15:04:34. It took 22 Seconds
+----------------------------------------------------------------------
+Simulation finished at 24/10/2026 15:04:34. It took 1 Minute 49 Seconds

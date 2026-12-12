@@ -1,0 +1,27 @@
+diff -ru ../../sim_project/src/edu/boun/edgecloudsim/utils/SimLogger.java sim_diag/src/edu/boun/edgecloudsim/utils/SimLogger.java
+--- ../../sim_project/src/edu/boun/edgecloudsim/utils/SimLogger.java	2026-10-24 12:32:42
++++ sim_diag/src/edu/boun/edgecloudsim/utils/SimLogger.java	2026-11-05 10:29:31
+@@ -712,8 +712,15 @@
+ 		}
+ 
+ 		// Remaining entries represent tasks that had not completed when the simulation stopped.
++		int diagWarmUpUnfinished = 0;   // V-14 diagnostic only: print, change nothing
+ 		for (Map.Entry<Integer, LogItem> entry : taskMap.entrySet()) {
+ 			LogItem value = entry.getValue();
++			if (value.isInWarmUpPeriod()) {
++				diagWarmUpUnfinished++;
++				System.out.println("V14DIAG warm-up task unfinished at the end: status=" + value.getStatus()
++						+ " taskId;deviceId;datacenterId;hostId;vmId;vmType;taskType;length;inputType;outputSize;startTime;endTime;= "
++						+ value.toString(entry.getKey()));
++			}
+ 
+ 			uncompletedTask[value.getTaskType()]++;
+ 			if (value.getVmType() == SimSettings.VM_TYPES.CLOUD_VM.ordinal())
+@@ -723,6 +730,7 @@
+ 			else
+ 				uncompletedTaskOnEdge[value.getTaskType()]++;
+ 		}
++		System.out.println("V14DIAG warm-up tasks unfinished at the end: " + diagWarmUpUnfinished + " of " + taskMap.size() + " unfinished");
+ 
+ 		// calculate total values
+ 		uncompletedTask[numOfAppTypes] = IntStream.of(uncompletedTask).sum();

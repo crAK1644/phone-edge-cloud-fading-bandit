@@ -1,0 +1,45 @@
+Simulation started at 05/11/2026 01:33:54
+Simulation seed: 630657802
+----------------------------------------------------------------------
+Output folder is available; cleaning 'out'
+Scenario started at 05/11/2026 01:33:54
+Scenario: DEFAULT_SCENARIO - Policy: PLAIN_BANDIT - #iteration: 1
+Duration: 30.0 min (warm up period: 5.0 min) - #devices: 300
+Creating tasks...Done, 
+Creating device locations...Done.
+Learner PLAIN_BANDIT: BETA=0.1, task length range 8000.0-20000.0 MI
+SimManager is starting...Done.
+.........10.........20.........30.........40.........50.........60.........70.........80.........90.........100
+AUGMENTED_REALITY
+# of tasks (Edge/Cloud): 45258(26353/3418)
+# of failed tasks (Edge/Cloud): 416(378/31)
+# of completed tasks (Edge/Cloud): 44842(25975/3387)
+---------------------------------------
+HEALTH_APP
+# of tasks (Edge/Cloud): 28306(7429/4215)
+# of failed tasks (Edge/Cloud): 85(61/24)
+# of completed tasks (Edge/Cloud): 28221(7368/4191)
+---------------------------------------
+INFOTAINMENT_APP
+# of tasks (Edge/Cloud): 18540(9415/1707)
+# of failed tasks (Edge/Cloud): 151(126/25)
+# of completed tasks (Edge/Cloud): 18389(9289/1682)
+---------------------------------------
+# of tasks (Edge/Cloud/Mobile): 92104(43197/9340/39567)
+# of failed tasks (Edge/Cloud/Mobile): 652(565/80/7)
+# of completed tasks (Edge/Cloud/Mobile): 91452(42632/9260/39560)
+# of uncompleted tasks (Edge/Cloud/Mobile): 186(132/7/47)
+# of failed tasks due to vm capacity (Edge/Cloud/Mobile): 7(0/0/7)
+# of failed tasks due to Mobility/WLAN Range/Network(WLAN/MAN/WAN/GSM): 645/0/0(0/0/0/0)
+percentage of failed tasks: 0.707895%
+average service time: 2.797645 seconds. (on Edge: 3.999442, on Cloud: 2.609462, on Mobile: 1.546573)
+average processing time: 2.448445 seconds. (on Edge: 3.805766, on Cloud: 0.052407, on Mobile: 1.546573)
+average network delay: 0.615415 seconds. (LAN delay: 0.176341, MAN delay: 0.019070, WAN delay: 2.557055, GSM delay: 0.000000)
+average server utilization Edge/Cloud/Mobile: 4.290462/0.078595/2.089900
+average cost: 0.0$
+average overhead: 565.8702879353774 ns
+average QoE (for all): 0.0%
+average QoE (for executed): 0.0%
+Scenario finished at 05/11/2026 01:37:04. It took 3 Minutes 10 Seconds
+----------------------------------------------------------------------
+Simulation finished at 05/11/2026 01:37:04. It took 3 Minutes 10 Seconds

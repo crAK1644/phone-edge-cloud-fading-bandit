@@ -1,0 +1,18 @@
+     1202.25 real      1169.10 user        12.94 sys
+           370769920  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              162558  page reclaims
+                   5  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   7  signals received
+                 169  voluntary context switches
+              958922  involuntary context switches
+       1733101356660  instructions retired
+       2240323969650  cycles elapsed
+           439616688  peak memory footprint

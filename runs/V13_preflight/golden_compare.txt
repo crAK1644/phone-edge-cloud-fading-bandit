@@ -1,0 +1,9 @@
+== FADING_BANDIT_n200 vs runs/V12_frozen_defaults/FADING_BANDIT_h60_F4_b0.1_n200
+compared 8 files, 0 differ
+exit=0
+== PLAIN_BANDIT_n200 vs runs/V12_frozen_defaults/PLAIN_BANDIT_b0.1_n200
+compared 8 files, 0 differ
+exit=0
+== old5 vs runs/V10_warmup_fix/old5
+compared 40 files, 0 differ
+exit=0

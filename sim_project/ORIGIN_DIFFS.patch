@@ -1,0 +1,626 @@
+# Every line we changed, against the professor's original files at EdgeCloudSim commit 83969dd.
+# Made by term_project (LOG.md C-9; remade with make_patch.sh). Read with any diff viewer. '-' = original line, '+' = our line.
+# FadingBandit.java is new (no original), so it is not in this file; see IMPLEMENTATION.md.
+--- original: src/edu/boun/edgecloudsim/applications/tutorial3/MainApp.java
++++ ours: src/edu/boun/edgecloudsim/applications/phone_edge_cloud/MainApp.java
+@@ -8,7 +8,7 @@
+  * Copyright (c) 2017, Bogazici University, Istanbul, Turkey
+  */
+ 
+-package edu.boun.edgecloudsim.applications.tutorial3;
++package edu.boun.edgecloudsim.applications.phone_edge_cloud;
+ 
+ import java.io.File;
+ import java.text.DateFormat;
+@@ -31,7 +31,7 @@
+ 	/** Number of command-line arguments accepted by the runner. */
+ 	public static final int EXPECTED_NUM_OF_ARGS = 5;
+ 	/** Directory containing this tutorial's configuration files. */
+-	public static final String APPLICATION_FOLDER = "tutorial3";
++	public static final String APPLICATION_FOLDER = "phone_edge_cloud";
+ 
+ 	/** Creates an entry-point object; invoking {@link #main(String[])} is preferred. */
+ 	public MainApp() {
+@@ -157,6 +157,9 @@
+ 						// Extract current simulation factors and log scenario header
+ 						String simScenario = SS.getSimulationScenarios()[k];
+ 						String orchestratorPolicy = SS.getOrchestratorPolicies()[i];
++						// Our change (term_project/LOG.md C-8): restart the random numbers before every run, so all
++						// policies at the same crowd size get exactly the same tasks and moves
++						SimUtils.setSeed(SimUtils.getSeed());
+ 						Date ScenarioStartDate = Calendar.getInstance().getTime();
+ 						now = df.format(ScenarioStartDate);
+ 
+--- original: src/edu/boun/edgecloudsim/applications/tutorial3/SampleScenarioFactory.java
++++ ours: src/edu/boun/edgecloudsim/applications/phone_edge_cloud/SampleScenarioFactory.java
+@@ -9,7 +9,7 @@
+  * Copyright (c) 2017, Bogazici University, Istanbul, Turkey
+  */
+ 
+-package edu.boun.edgecloudsim.applications.tutorial3;
++package edu.boun.edgecloudsim.applications.phone_edge_cloud;
+ 
+ import edu.boun.edgecloudsim.cloud_server.CloudServerManager;
+ import edu.boun.edgecloudsim.cloud_server.DefaultCloudServerManager;
+@@ -18,7 +18,6 @@
+ import edu.boun.edgecloudsim.edge_server.DefaultEdgeServerManager;
+ import edu.boun.edgecloudsim.edge_server.EdgeServerManager;
+ import edu.boun.edgecloudsim.edge_client.MobileDeviceManager;
+-import edu.boun.edgecloudsim.edge_client.mobile_processing_unit.DefaultMobileServerManager;
+ import edu.boun.edgecloudsim.edge_client.mobile_processing_unit.MobileServerManager;
+ import edu.boun.edgecloudsim.mobility.MobilityModel;
+ import edu.boun.edgecloudsim.mobility.NomadicMobility;
+@@ -61,7 +60,7 @@
+ 	@Override
+ 	public EdgeOrchestrator getEdgeOrchestrator() {
+ 		// Offloading target & VM selection logic
+-		return new SampleEdgeOrchestrator(orchestratorPolicy, simScenario);
++		return new SampleEdgeOrchestrator(orchestratorPolicy, simScenario, numOfMobileDevice);
+ 	}
+ 
+ 	@Override
+@@ -96,7 +95,7 @@
+ 
+ 	@Override
+ 	public MobileServerManager getMobileServerManager() {
+-		// Local (on-device) processing support
+-		return new DefaultMobileServerManager();
++		// One VM per phone, so tasks can also run on the phone (tutorial2's manager)
++		return new SampleMobileServerManager(numOfMobileDevice);
+ 	}
+ }
+--- original: src/edu/boun/edgecloudsim/applications/tutorial3/SampleEdgeOrchestrator.java
++++ ours: src/edu/boun/edgecloudsim/applications/phone_edge_cloud/SampleEdgeOrchestrator.java
+@@ -10,7 +10,7 @@
+  * Copyright (c) 2022, Bogazici University, Istanbul, Turkey
+  */
+ 
+-package edu.boun.edgecloudsim.applications.tutorial3;
++package edu.boun.edgecloudsim.applications.phone_edge_cloud;
+ 
+ import java.util.List;
+ 
+@@ -26,18 +26,23 @@
+ import edu.boun.edgecloudsim.edge_orchestrator.EdgeOrchestrator;
+ import edu.boun.edgecloudsim.edge_server.EdgeVM;
+ import edu.boun.edgecloudsim.edge_client.CpuUtilizationModel_Custom;
++import edu.boun.edgecloudsim.edge_client.mobile_processing_unit.MobileVM;
+ import edu.boun.edgecloudsim.edge_client.Task;
++import edu.boun.edgecloudsim.network.NetworkModel;
+ import edu.boun.edgecloudsim.utils.SimLogger;
+ import edu.boun.edgecloudsim.utils.SimUtils;
+ 
+ /**
+  * Responsibilities:
+- * - Decide offloading target: cloud vs generic edge datacenter
++ * - Decide offloading target: own phone, generic edge datacenter or cloud
+  * - Policies:
+- *     NETWORK_BASED      : prefer cloud if estimated uplink WAN BW > 5 Mbps
+- *     UTILIZATION_BASED  : prefer cloud if overall edge utilization > 75%
+- *     RANDOM             : 50/50 coin flip
++ *     NETWORK_BASED         : prefer cloud if estimated uplink WAN BW > 5 Mbps, else edge (tutorial3)
++ *     UTILIZATION_BASED     : prefer cloud if overall edge utilization > 75%, else edge (tutorial3)
++ *     MOBILE_UTIL_HEURISTIC : phone if its load < 75%, else edge (tutorial2)
++ *     EDGE_UTIL_HEURISTIC   : edge if the local edge host's load < 90%, else phone (tutorial2)
++ *     RANDOM                : 1/3 each door (ours; both tutorials split only two doors 50/50)
+  * - VM selection (both cloud and edge): Least Loaded (pick VM with largest residual CPU capacity that fits)
++ * - VM selection (phone): the phone's own VM, if the task fits (tutorial2)
+  * Capacity definitions:
+  *     requiredCapacity = predicted CPU % for task on VM type
+  *     targetVmCapacity = 100 - current utilized CPU %
+@@ -47,20 +52,56 @@
+ 	// numberOfHost cached to avoid repeated settings lookups
+ 	private int numberOfHost; //used by load balancer
+ 
++	// Our change: the two learners (term_project/LOG.md D-8). Door order for both: 0 phone, 1 edge, 2 cloud.
++	private static final int[] DOORS = {SimSettings.MOBILE_DATACENTER_ID, SimSettings.GENERIC_EDGE_DEVICE_ID, SimSettings.CLOUD_DATACENTER_ID};
++	private final int numOfMobileDevice;
++	private MultiArmedBanditHelper plainBandit; // PLAIN_BANDIT: sample_app5's bandit, one notebook for all phones
++	private FadingBandit fadingBandit;          // FADING_BANDIT and its ablation variants: ours, one notebook per phone
++	private boolean isFading;
++	private boolean learnFromFailures;          // false only for FADING_BANDIT_NO_FAIL
++	private double failScore;                   // F (D-7.5)
++
+ 	/**
+ 	 * Creates a tutorial orchestrator.
+ 	 *
+ 	 * @param _policy orchestration-policy identifier
+ 	 * @param _simScenario simulation-scenario identifier
++	 * @param _numOfMobileDevice number of phones (our change: the fading bandit keeps one notebook per phone)
+ 	 */
+-	public SampleEdgeOrchestrator(String _policy, String _simScenario) {
++	public SampleEdgeOrchestrator(String _policy, String _simScenario, int _numOfMobileDevice) {
+ 		super(_policy, _simScenario);
++		numOfMobileDevice = _numOfMobileDevice;
+ 	}
+ 
+ 	@Override
+ 	public void initialize() {
+ 		// Cache total edge host count for iteration in getVmToOffload
+ 		numberOfHost=SimSettings.getInstance().getNumOfEdgeHosts();
++
++		// Our change: set up the learner this policy needs (LOG.md D-8)
++		isFading = policy.matches("FADING_BANDIT(_NO_FADE|_NO_FAIL|_NO_WIPE)?");
++		if(policy.equals("PLAIN_BANDIT") || isFading){
++			// Shortest and longest average task length over the whole app table
++			// (sample_app5 took the first and last app, which breaks with our app order)
++			double minTaskLength = Double.MAX_VALUE, maxTaskLength = 0;
++			for(double[] app : SimSettings.getInstance().getTaskLookUpTable()){
++				minTaskLength = Math.min(minTaskLength, app[7]);
++				maxTaskLength = Math.max(maxTaskLength, app[7]);
++			}
++			if(isFading){
++				double halfLife = policy.endsWith("_NO_FADE") ? Double.POSITIVE_INFINITY
++						: Double.parseDouble(System.getProperty("learner.h", "60"));
++				failScore = Double.parseDouble(System.getProperty("learner.F", "4"));
++				learnFromFailures = !policy.endsWith("_NO_FAIL");
++				fadingBandit = new FadingBandit(numOfMobileDevice, halfLife, !policy.endsWith("_NO_WIPE"), minTaskLength, maxTaskLength);
++				SimLogger.printLine("Learner " + policy + ": h=" + halfLife + " s, F=" + failScore
++						+ ", BETA=" + FadingBandit.BETA + ", failures=" + learnFromFailures + ", pages per place=" + !policy.endsWith("_NO_WIPE"));
++			}
++			else{
++				plainBandit = new MultiArmedBanditHelper(minTaskLength, maxTaskLength);
++				SimLogger.printLine("Learner PLAIN_BANDIT: BETA=" + MultiArmedBanditHelper.BETA + ", task length range " + minTaskLength + "-" + maxTaskLength + " MI");
++			}
++		}
+ 	}
+ 
+ 	/** Selects edge or cloud execution from the estimated WAN bandwidth. */
+@@ -68,20 +109,18 @@
+ 	public int getDeviceToOffload(Task task) {
+ 		int result = 0;
+ 
+-		// Create a tiny dummy task (128 KB up/down ~ 1 Mbit total each way) to probe WAN delay
+-		// Used to estimate available WAN bandwidth = transferred_bits / delay
+-		// (Simplistic instantaneous probe; ignores contention dynamics)
+-		Task dummyTask = new Task(0, 0, 0, 0, 128, 128, new UtilizationModelFull(), new UtilizationModelFull(), new UtilizationModelFull());
++		// Our change: tutorial3 computed the WAN probe and the edge average here for every policy;
++		// they now sit inside the two rules that use them, so other policies' overhead is not inflated.
++		if(policy.equals("NETWORK_BASED")){
++			// Create a tiny dummy task (128 KB up/down ~ 1 Mbit total each way) to probe WAN delay
++			// Used to estimate available WAN bandwidth = transferred_bits / delay
++			// (Simplistic instantaneous probe; ignores contention dynamics)
++			Task dummyTask = new Task(0, 0, 0, 0, 128, 128, new UtilizationModelFull(), new UtilizationModelFull(), new UtilizationModelFull());
+ 
+-		double wanDelay = SimManager.getInstance().getNetworkModel().getUploadDelay(task.getMobileDeviceId(),
+-				SimSettings.CLOUD_DATACENTER_ID, dummyTask /* 1 Mbit */);
+-		double wanBW = (wanDelay == 0) ? 0 : (1 / wanDelay); /* Mbps (since dummy payload ~1 Mbit) */
++			double wanDelay = SimManager.getInstance().getNetworkModel().getUploadDelay(task.getMobileDeviceId(),
++					SimSettings.CLOUD_DATACENTER_ID, dummyTask /* 1 Mbit */);
++			double wanBW = (wanDelay == 0) ? 0 : (1 / wanDelay); /* Mbps (since dummy payload ~1 Mbit) */
+ 
+-		// Aggregate edge utilization across all edge VMs (percentage basis)
+-		double edgeUtilization = SimManager.getInstance().getEdgeServerManager().getAvgUtilization();
+-
+-
+-		if(policy.equals("NETWORK_BASED")){
+ 			// Threshold heuristic: if WAN > 5 Mbps offload to cloud else stay at edge
+ 			if(wanBW > 5)
+ 				result = SimSettings.CLOUD_DATACENTER_ID;
+@@ -89,6 +128,8 @@
+ 				result = SimSettings.GENERIC_EDGE_DEVICE_ID;
+ 		}
+ 		else if(policy.equals("UTILIZATION_BASED")){
++			// Aggregate edge utilization across all edge VMs (percentage basis)
++			double edgeUtilization = SimManager.getInstance().getEdgeServerManager().getAvgUtilization();
+ 			// If edge utilization exceeds 75%, divert load to cloud to prevent saturation
+ 			double utilization = edgeUtilization;
+ 			if(utilization > 75)
+@@ -97,13 +138,66 @@
+ 				result = SimSettings.GENERIC_EDGE_DEVICE_ID;
+ 		}
+ 		else if(policy.equals("RANDOM")){
+-			// Fair random split between edge and cloud resources
++			// Our change: fair random split over all three doors (phone, edge, cloud), 1/3 each
+ 			double randomNumber = SimUtils.getRandomDoubleNumber(0, 1);
+-			if(randomNumber < 0.5)
++			if(randomNumber < 1.0/3)
++				result = SimSettings.MOBILE_DATACENTER_ID;
++			else if(randomNumber < 2.0/3)
++				result = SimSettings.GENERIC_EDGE_DEVICE_ID;
++			else
+ 				result = SimSettings.CLOUD_DATACENTER_ID;
++		}
++		else if(policy.equals("MOBILE_UTIL_HEURISTIC")){
++			// tutorial2 rule: keep the task on the phone if the phone's load is below 75%, else edge
++			SampleMobileServerManager smsm = (SampleMobileServerManager)SimManager.getInstance().getMobileServerManager();
++			double mobileUtilization = smsm.getAvgHostUtilization(task.getMobileDeviceId());
++			if(mobileUtilization < 75)
++				result = SimSettings.MOBILE_DATACENTER_ID;
+ 			else
+ 				result = SimSettings.GENERIC_EDGE_DEVICE_ID;
+ 		}
++		else if(policy.equals("EDGE_UTIL_HEURISTIC")){
++			// tutorial2 rule: edge if the host at the phone's own access point is below 90% load, else phone.
++			// Host id == serving WLAN id, because each place has one host (edge_devices.xml).
++			// Host load = mean of its VMs' loads, as in tutorial2's SampleEdgeServerManager.getAvgHostUtilization.
++			// ponytail: the rule looks at the local host only; our edge door may still pick any host (D-3).
++			int relatedHostId = SimManager.getInstance().getMobilityModel().getLocation(task.getMobileDeviceId(), CloudSim.clock()).getServingWlanId();
++			List<EdgeVM> vmArray = SimManager.getInstance().getEdgeServerManager().getVmList(relatedHostId);
++			double localEdgeUtilization = 0;
++			for(int vmIndex=0; vmIndex<vmArray.size(); vmIndex++)
++				localEdgeUtilization += vmArray.get(vmIndex).getCloudletScheduler().getTotalUtilizationOfCpu(CloudSim.clock());
++			localEdgeUtilization /= vmArray.size();
++			if(localEdgeUtilization < 90)
++				result = SimSettings.GENERIC_EDGE_DEVICE_ID;
++			else
++				result = SimSettings.MOBILE_DATACENTER_ID;
++		}
++		else if(policy.equals("PLAIN_BANDIT")){
++			// sample_app5's bandit (VehicularEdgeOrchestrator.java:268-289), ported to our three doors (LOG.md D-8)
++			double taskLength = Math.max(1, task.getCloudletLength()); // length 0 read as 1 MI (D-8)
++			if(!plainBandit.isInitialized()){
++				// One pretend note per door: this first task's expected delay there.
++				// ponytail: sample_app5 also swaps a zero delay for a maximum; the network is empty at the first task, so none is zero.
++				NetworkModel networkModel = SimManager.getInstance().getNetworkModel();
++				int phone = task.getMobileDeviceId();
++				double[] expectedDelays = {
++						taskLength / SimSettings.getInstance().getMipsForMobileVM(),
++						networkModel.getUploadDelay(phone, SimSettings.GENERIC_EDGE_DEVICE_ID, task)
++								+ networkModel.getDownloadDelay(SimSettings.GENERIC_EDGE_DEVICE_ID, phone, task)
++								+ taskLength / SimManager.getInstance().getEdgeServerManager().getVmList(0).get(0).getMips(),
++						networkModel.getUploadDelay(phone, SimSettings.CLOUD_DATACENTER_ID, task)
++								+ networkModel.getDownloadDelay(SimSettings.CLOUD_DATACENTER_ID, phone, task)
++								+ taskLength / SimSettings.getInstance().getMipsForCloudVM()
++				};
++				plainBandit.initialize(expectedDelays, taskLength);
++			}
++			result = DOORS[plainBandit.runUCB(taskLength)];
++		}
++		else if(isFading){
++			// Our learner (LOG.md D-7, D-8): this phone's own notebook, page of its current place
++			result = DOORS[fadingBandit.choose(task.getMobileDeviceId(), task.getSubmittedLocation().getServingWlanId(),
++					task.getCloudletLength(), CloudSim.clock())];
++		}
+ 		else {
+ 			// Unknown policy => configuration error
+ 			SimLogger.printLine("Unknown edge orchestrator policy! Terminating simulation...");
+@@ -118,7 +212,15 @@
+ 		// Select VM with maximum residual capacity that can host predicted load (Least Loaded / WORST FIT)
+ 		Vm selectedVM = null;
+ 
+-		if(deviceId == SimSettings.CLOUD_DATACENTER_ID){
++		if(deviceId == SimSettings.MOBILE_DATACENTER_ID){
++			// Phone path (from tutorial2): the phone's single VM, if the task's claim fits in its free share
++			List<MobileVM> vmArray = SimManager.getInstance().getMobileServerManager().getVmList(task.getMobileDeviceId());
++			double requiredCapacity = ((CpuUtilizationModel_Custom)task.getUtilizationModelCpu()).predictUtilization(vmArray.get(0).getVmType());
++			double targetVmCapacity = (double) 100 - vmArray.get(0).getCloudletScheduler().getTotalUtilizationOfCpu(CloudSim.clock());
++			if (requiredCapacity <= targetVmCapacity)
++				selectedVM = vmArray.get(0);
++		}
++		else if(deviceId == SimSettings.CLOUD_DATACENTER_ID){
+ 			// Iterate all cloud hosts and VMs
+ 			// Select a cloud VM with the least-loaded policy.
+ 			double selectedVmCapacity = 0; //start with min value
+@@ -161,6 +263,33 @@
+ 		}
+ 
+ 		return selectedVM;
++	}
++
++	/**
++	 * Our change (LOG.md D-7.3, D-8): the device manager reports every task that ends or is lost.
++	 * Both learners hear exactly the same events; every other policy ignores them.
++	 */
++	public void taskFinished(Task task, boolean success) {
++		double serviceTime = CloudSim.clock() - task.getCreationTime(); // same quantity SimLogger reports
++		if(policy.equals("PLAIN_BANDIT")){
++			// sample_app5 passes the service time on success and 0 on failure (VehicularEdgeOrchestrator.java:527,543)
++			plainBandit.updateUCB(task, success ? serviceTime : 0);
++		}
++		else if(isFading && (success || learnFromFailures)){
++			// Score 1.0 = this app's average task alone on the phone (D-9); a lost task costs F (D-7.5)
++			double phoneAloneTime = SimSettings.getInstance().getTaskLookUpTable()[task.getTaskType()][7]
++					/ SimSettings.getInstance().getMipsForMobileVM();
++			double score = success ? serviceTime / phoneAloneTime : failScore;
++			fadingBandit.addNote(task.getMobileDeviceId(), doorOf(task.getAssociatedDatacenterId()),
++					task.getSubmittedLocation().getServingWlanId(), score, CloudSim.clock());
++		}
++	}
++
++	private static int doorOf(int datacenterId) {
++		for(int door=0; door<DOORS.length; door++)
++			if(DOORS[door] == datacenterId)
++				return door;
++		throw new IllegalArgumentException("Unknown door: " + datacenterId);
+ 	}
+ 
+ 	@Override
+--- original: src/edu/boun/edgecloudsim/applications/tutorial3/SampleMobileDeviceManager.java
++++ ours: src/edu/boun/edgecloudsim/applications/phone_edge_cloud/SampleMobileDeviceManager.java
+@@ -26,7 +26,7 @@
+  * Copyright (c) 2017, Bogazici University, Istanbul, Turkey
+  */
+ 
+-package edu.boun.edgecloudsim.applications.tutorial3;
++package edu.boun.edgecloudsim.applications.phone_edge_cloud;
+ 
+ import org.cloudbus.cloudsim.UtilizationModel;
+ import org.cloudbus.cloudsim.UtilizationModelFull;
+@@ -71,6 +71,7 @@
+ 	private static final int REQUEST_RECEIVED_BY_EDGE_DEVICE_TO_RELAY_NEIGHBOR = BASE + 5; // local edge will forward to neighbor
+ 	private static final int RESPONSE_RECEIVED_BY_MOBILE_DEVICE = BASE + 6; // final result delivered to mobile
+ 	private static final int RESPONSE_RECEIVED_BY_EDGE_DEVICE_TO_RELAY_MOBILE_DEVICE = BASE + 7; // remote edge sending result back to origin edge for WLAN hop
++	private static final int REQUEST_RECEIVED_BY_MOBILE_DEVICE = BASE + 8; // phone path (from tutorial2): task runs on the phone's own VM
+ 
+ 	private static final double MM1_QUEUE_MODEL_UPDATE_INTEVAL = 5; //seconds (periodic refresh for MAN queue)
+ 
+@@ -128,7 +129,12 @@
+ 
+ 		SimLogger.getInstance().taskExecuted(task.getCloudletId());
+ 
+-		if(task.getAssociatedDatacenterId() == SimSettings.CLOUD_DATACENTER_ID){
++		if(task.getAssociatedDatacenterId() == SimSettings.MOBILE_DATACENTER_ID){
++			// Phone path (from tutorial2): the result is already on the phone, no network, no mobility check
++			SimLogger.getInstance().taskEnded(task.getCloudletId(), CloudSim.clock());
++			reportToOrchestrator(task, true);
++		}
++		else if(task.getAssociatedDatacenterId() == SimSettings.CLOUD_DATACENTER_ID){
+ 			// Cloud result path: WAN download -> mobility validation -> schedule response
+ 			// Bandwidth failure: delay<=0
+ 			// Mobility failure: WLAN changed
+@@ -145,11 +151,13 @@
+ 				else
+ 				{
+ 					SimLogger.getInstance().failedDueToMobility(task.getCloudletId(), CloudSim.clock());
++					reportToOrchestrator(task, false);
+ 				}
+ 			}
+ 			else
+ 			{
+ 				SimLogger.getInstance().failedDueToBandwidth(task.getCloudletId(), CloudSim.clock(), NETWORK_DELAY_TYPES.WAN_DELAY);
++				reportToOrchestrator(task, false);
+ 			}
+ 		}
+ 		else{
+@@ -189,11 +197,13 @@
+ 				else
+ 				{
+ 					SimLogger.getInstance().failedDueToMobility(task.getCloudletId(), CloudSim.clock());
++					reportToOrchestrator(task, false);
+ 				}
+ 			}
+ 			else
+ 			{
+ 				SimLogger.getInstance().failedDueToBandwidth(task.getCloudletId(), CloudSim.clock(), delayType);
++				reportToOrchestrator(task, false);
+ 			}
+ 		}
+ 	}
+@@ -220,6 +230,13 @@
+ 
+ 				break;
+ 			}
++			case REQUEST_RECEIVED_BY_MOBILE_DEVICE:
++			{
++				// Phone path (from tutorial2): no upload, submit to the phone's own VM
++				Task task = (Task) ev.getData();
++				submitTaskToVm(task, SimSettings.VM_TYPES.MOBILE_VM);
++				break;
++			}
+ 			case REQUEST_RECEIVED_BY_CLOUD:
+ 			{
+ 				// Upload finished at cloud; submit task to cloud VM
+@@ -265,6 +282,7 @@
+ 							CloudSim.clock(),
+ 							SimSettings.VM_TYPES.EDGE_VM.ordinal(),
+ 							NETWORK_DELAY_TYPES.MAN_DELAY);
++					reportToOrchestrator(task, false);
+ 				}
+ 
+ 				break;
+@@ -290,11 +308,13 @@
+ 					else
+ 					{
+ 						SimLogger.getInstance().failedDueToMobility(task.getCloudletId(), CloudSim.clock());
++						reportToOrchestrator(task, false);
+ 					}
+ 				}
+ 				else
+ 				{
+ 					SimLogger.getInstance().failedDueToBandwidth(task.getCloudletId(), CloudSim.clock(), NETWORK_DELAY_TYPES.WLAN_DELAY);
++					reportToOrchestrator(task, false);
+ 				}
+ 
+ 				break;
+@@ -310,6 +330,7 @@
+ 					networkModel.downloadFinished(task.getSubmittedLocation(), SimSettings.GENERIC_EDGE_DEVICE_ID);
+ 
+ 				SimLogger.getInstance().taskEnded(task.getCloudletId(), CloudSim.clock());
++				reportToOrchestrator(task, true);
+ 				break;
+ 			}
+ 			default:
+@@ -335,8 +356,8 @@
+ 
+ 		int vmType=0;
+ 		int nextEvent=0;
+-		int nextDeviceForNetworkModel;
+-		NETWORK_DELAY_TYPES delayType;
++		int nextDeviceForNetworkModel = 0;
++		NETWORK_DELAY_TYPES delayType = null;
+ 		double delay=0;
+ 
+ 		NetworkModel networkModel = SimManager.getInstance().getNetworkModel();
+@@ -364,7 +385,15 @@
+ 
+ 		SimLogger.getInstance().setOrchestratorOverhead(task.getCloudletId(), estimatedTime);
+ 
+-		if(nextHopId == SimSettings.CLOUD_DATACENTER_ID){
++		// Our change: write the chosen door on the task now, so a rejected task also knows its door (LOG.md D-8)
++		task.setAssociatedDatacenterId(nextHopId);
++
++		if(nextHopId == SimSettings.MOBILE_DATACENTER_ID){
++			// Phone path (from tutorial2): no network, so no upload delay
++			vmType = SimSettings.VM_TYPES.MOBILE_VM.ordinal();
++			nextEvent = REQUEST_RECEIVED_BY_MOBILE_DEVICE;
++		}
++		else if(nextHopId == SimSettings.CLOUD_DATACENTER_ID){
+ 			delay = networkModel.getUploadDelay(task.getMobileDeviceId(), SimSettings.CLOUD_DATACENTER_ID, task);
+ 			vmType = SimSettings.VM_TYPES.CLOUD_VM.ordinal();
+ 			nextEvent = REQUEST_RECEIVED_BY_CLOUD;
+@@ -379,7 +408,7 @@
+ 			nextDeviceForNetworkModel = SimSettings.GENERIC_EDGE_DEVICE_ID;
+ 		}
+ 
+-		if(delay>0){
++		if(delay>0 || nextHopId == SimSettings.MOBILE_DATACENTER_ID){
+ 
+ 			Vm selectedVM = SimManager.getInstance().getEdgeOrchestrator().getVmToOffload(task, nextHopId);
+ 
+@@ -407,23 +436,36 @@
+ 						nextEvent = REQUEST_RECEIVED_BY_EDGE_DEVICE_TO_RELAY_NEIGHBOR;
+ 					}
+ 				}
+-				networkModel.uploadStarted(currentLocation, nextDeviceForNetworkModel);
++				if(nextHopId == SimSettings.MOBILE_DATACENTER_ID){
++					// Phone path (from tutorial2): nothing is uploaded
++					SimLogger.getInstance().taskStarted(task.getCloudletId(), CloudSim.clock());
++				}
++				else{
++					networkModel.uploadStarted(currentLocation, nextDeviceForNetworkModel);
+ 
+-				SimLogger.getInstance().taskStarted(task.getCloudletId(), CloudSim.clock());
+-				SimLogger.getInstance().setUploadDelay(task.getCloudletId(), delay, delayType);
++					SimLogger.getInstance().taskStarted(task.getCloudletId(), CloudSim.clock());
++					SimLogger.getInstance().setUploadDelay(task.getCloudletId(), delay, delayType);
++				}
+ 
+ 				schedule(getId(), delay, nextEvent, task);
+ 			}
+ 			else{
+ 				// VM capacity failure
+ 				SimLogger.getInstance().rejectedDueToVMCapacity(task.getCloudletId(), CloudSim.clock(), vmType);
++				reportToOrchestrator(task, false);
+ 			}
+ 		}
+ 		else
+ 		{
+ 			// Bandwidth rejection
+ 			SimLogger.getInstance().rejectedDueToBandwidth(task.getCloudletId(), CloudSim.clock(), vmType, delayType);
++			reportToOrchestrator(task, false);
+ 		}
++	}
++
++	/** Our change (LOG.md D-7.3, D-8): every success and every failure SimLogger records is also told to the orchestrator. */
++	private void reportToOrchestrator(Task task, boolean success) {
++		((SampleEdgeOrchestrator)SimManager.getInstance().getEdgeOrchestrator()).taskFinished(task, success);
+ 	}
+ 
+ 	private void submitTaskToVm(Task task, SimSettings.VM_TYPES vmType) {
+--- original: src/edu/boun/edgecloudsim/applications/tutorial3/SampleNetworkModel.java
++++ ours: src/edu/boun/edgecloudsim/applications/phone_edge_cloud/SampleNetworkModel.java
+@@ -16,7 +16,7 @@
+  * Copyright (c) 2017, Bogazici University, Istanbul, Turkey
+  */
+ 
+-package edu.boun.edgecloudsim.applications.tutorial3;
++package edu.boun.edgecloudsim.applications.phone_edge_cloud;
+ 
+ import org.cloudbus.cloudsim.core.CloudSim;
+ 
+@@ -336,12 +336,33 @@
+ 
+ 	@Override
+ 	public void downloadStarted(Location accessPointLocation, int sourceDeviceId) {
+-		// ...existing code...
++		// Our fix (D1): tutorial3 left this empty ("...existing code..."), so downloading phones were never
++		// counted as WLAN/WAN users. Body copied from tutorial2/SampleNetworkModel.java downloadStarted.
++		if(sourceDeviceId == SimSettings.CLOUD_DATACENTER_ID)
++			wanClients[accessPointLocation.getServingWlanId()]++;
++		else if(sourceDeviceId == SimSettings.GENERIC_EDGE_DEVICE_ID)
++			wlanClients[accessPointLocation.getServingWlanId()]++;
++		else if(sourceDeviceId == SimSettings.GENERIC_EDGE_DEVICE_ID+1)
++			manClients++;
++		else {
++			SimLogger.printLine("Error - unknown device id in downloadStarted(). Terminating simulation...");
++			edu.boun.edgecloudsim.utils.SimUtils.terminateSimulation();
++		}
+ 	}
+ 
+ 	@Override
+ 	public void downloadFinished(Location accessPointLocation, int sourceDeviceId) {
+-		// ...existing code...
++		// Our fix (D1): see downloadStarted. Body copied from tutorial2/SampleNetworkModel.java downloadFinished.
++		if(sourceDeviceId == SimSettings.CLOUD_DATACENTER_ID)
++			wanClients[accessPointLocation.getServingWlanId()]--;
++		else if(sourceDeviceId == SimSettings.GENERIC_EDGE_DEVICE_ID)
++			wlanClients[accessPointLocation.getServingWlanId()]--;
++		else if(sourceDeviceId == SimSettings.GENERIC_EDGE_DEVICE_ID+1)
++			manClients--;
++		else {
++			SimLogger.printLine("Error - unknown device id in downloadFinished(). Terminating simulation...");
++			edu.boun.edgecloudsim.utils.SimUtils.terminateSimulation();
++		}
+ 	}
+ 
+ 	private double getWlanDownloadDelay(Location accessPointLocation, double dataSize) {
+--- original: src/edu/boun/edgecloudsim/applications/tutorial2/SampleMobileServerManager.java
++++ ours: src/edu/boun/edgecloudsim/applications/phone_edge_cloud/SampleMobileServerManager.java
+@@ -10,7 +10,7 @@
+  * Copyright (c) 2017, Bogazici University, Istanbul, Turkey
+  */
+ 
+-package edu.boun.edgecloudsim.applications.tutorial2;
++package edu.boun.edgecloudsim.applications.phone_edge_cloud;
+ 
+ import java.util.ArrayList;
+ import java.util.LinkedList;
+--- original: src/edu/boun/edgecloudsim/applications/sample_app5/MultiArmedBanditHelper.java
++++ ours: src/edu/boun/edgecloudsim/applications/phone_edge_cloud/MultiArmedBanditHelper.java
+@@ -1,13 +1,15 @@
+ /* SPDX-License-Identifier: GPL-3.0-or-later */
+-package edu.boun.edgecloudsim.applications.sample_app5;
++package edu.boun.edgecloudsim.applications.phone_edge_cloud;
+ 
++import edu.boun.edgecloudsim.core.SimSettings;
+ import edu.boun.edgecloudsim.edge_client.Task;
+ import edu.boun.edgecloudsim.utils.SimLogger;
+ 
+ /** Implements the sample policy's upper-confidence-bound arm selection. */
+ public class MultiArmedBanditHelper {
+ 	// Confidence parameter for Upper Confidence Bound algorithm
+-	private static final double BETA = 1;
++	// Our change (LOG.md C-12, D-13, C-18): default 0.1 = the tuned, frozen value (sample_app5 used 1); -Dlearner.beta overrides it
++	static final double BETA = Double.parseDouble(System.getProperty("learner.beta", "0.1"));
+ 
+ 	private double MAX_TASK_LENGTH;
+ 	private double MIN_TASK_LENGTH;
+@@ -114,19 +116,21 @@
+ 		if (task == null) {
+ 			throw new IllegalArgumentException("Task cannot be null");
+ 		}
+-		double taskLength = task.getCloudletLength();
++		// Our change: a random length rounded down to 0 MI is read as 1 MI, instead of stopping the run (LOG.md D-8)
++		double taskLength = Math.max(1, task.getCloudletLength());
+ 		validatePositiveFinite(taskLength, "Task length");
+ 		int choice = 0;
+ 
+ 		// Map datacenter ID to array index
++		// Our change: our three doors (phone, edge, cloud) instead of sample_app5's (edge, cloud via RSU, cloud via GSM)
+ 		switch (task.getAssociatedDatacenterId()) {
+-		case VehicularEdgeOrchestrator.CLOUD_DATACENTER_VIA_GSM:
++		case SimSettings.CLOUD_DATACENTER_ID:
+ 			choice = 2;
+ 			break;
+-		case VehicularEdgeOrchestrator.CLOUD_DATACENTER_VIA_RSU:
++		case SimSettings.GENERIC_EDGE_DEVICE_ID:
+ 			choice = 1;
+ 			break;
+-		case VehicularEdgeOrchestrator.EDGE_DATACENTER:
++		case SimSettings.MOBILE_DATACENTER_ID:
+ 			choice = 0;
+ 			break;
+ 		default:
+--- original: src/edu/boun/edgecloudsim/utils/SimLogger.java
++++ ours: src/edu/boun/edgecloudsim/utils/SimLogger.java
+@@ -1394,6 +1394,9 @@
+ 		networkError = NETWORK_ERRORS.NONE;
+ 		status = SimLogger.TASK_STATUS.CREATED;
+ 		taskEndTime = 0;
++		// term_project fix (LOG.md C-10, F-13): decide "warm-up" when the task is created. Before, only
++		// taskStarted() set it, so a task rejected before it started was counted even during warm-up.
++		isInWarmUpPeriod = org.cloudbus.cloudsim.core.CloudSim.clock() < SimSettings.getInstance().getWarmUpPeriod();
+ 	}
+ 
+ 	public void taskStarted(double time) {

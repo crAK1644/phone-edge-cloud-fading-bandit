@@ -1,0 +1,12 @@
+start: 2026-11-05 11:25:01
+2026-11-05 11:25:10 exit=0 /Users/ayberkkarataban/CMPE583/term_project/runs/V15_reruns/MOBILE_UTIL_HEURISTIC_n100_s630657802
+2026-11-05 11:25:10 exit=0 /Users/ayberkkarataban/CMPE583/term_project/runs/V15_reruns/PLAIN_BANDIT_n100_s245858420
+2026-11-05 11:25:51 exit=0 /Users/ayberkkarataban/CMPE583/term_project/runs/V15_reruns/FADING_BANDIT_NO_FADE_n200_s304403160
+2026-11-05 11:25:54 exit=0 /Users/ayberkkarataban/CMPE583/term_project/runs/V15_reruns/PLAIN_BANDIT_n200_s617280462
+2026-11-05 11:27:26 exit=0 /Users/ayberkkarataban/CMPE583/term_project/runs/V15_reruns/MOBILE_UTIL_HEURISTIC_n300_s245858420
+2026-11-05 11:28:03 exit=0 /Users/ayberkkarataban/CMPE583/term_project/runs/V15_reruns/FADING_BANDIT_NO_FADE_n400_s630657802
+2026-11-05 11:29:53 exit=0 /Users/ayberkkarataban/CMPE583/term_project/runs/V15_reruns/FADING_BANDIT_n500_s245858420
+2026-11-05 11:31:08 exit=0 /Users/ayberkkarataban/CMPE583/term_project/runs/V15_reruns/PLAIN_BANDIT_n500_s1375532850
+2026-11-05 11:31:30 exit=0 /Users/ayberkkarataban/CMPE583/term_project/runs/V15_reruns/FADING_BANDIT_NO_FADE_n600_s617280462
+2026-11-05 11:32:24 exit=0 /Users/ayberkkarataban/CMPE583/term_project/runs/V15_reruns/FADING_BANDIT_NO_FADE_n600_s630657802
+end: 2026-11-05 11:32:24

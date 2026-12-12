@@ -1,0 +1,13 @@
+
+PLAIN_BANDIT: lowest mean failed 5.18%, safe limit 6.18%
+setting                            runs  failed  service   | failed % / service s at 200, 600, 1000 phones
+PLAIN_BANDIT_b0.01                    9   5.40%    4.88 s  |  0.65/ 2.42   0.96/ 3.60  14.58/ 8.64  WINNER
+PLAIN_BANDIT_b0.001                   9   5.77%    4.91 s  |  0.65/ 2.30   0.95/ 3.61  15.71/ 8.82  safe
+PLAIN_BANDIT_b0.1                     9   5.21%    4.94 s  |  0.67/ 2.65   1.39/ 3.68  13.58/ 8.49  safe
+PLAIN_BANDIT_b0.25                    9   5.28%    5.03 s  |  0.72/ 2.84   1.53/ 3.74  13.57/ 8.52  safe
+PLAIN_BANDIT_b0.5                     9   5.18%    5.10 s  |  0.75/ 2.94   1.77/ 3.91  13.02/ 8.45  safe
+PLAIN_BANDIT_b0.0001                  9   7.34%    5.23 s  |  0.67/ 2.25   0.98/ 3.62  20.38/ 9.80  
+PLAIN_BANDIT_b1                       9   5.89%    5.25 s  |  0.79/ 3.06   2.61/ 3.97  14.27/ 8.72  safe
+PLAIN_BANDIT_b0.000001                9   9.33%    5.82 s  |  0.73/ 2.20   5.06/ 5.05  22.21/10.22  
+PLAIN_BANDIT_b0.00001                 9   9.28%    5.85 s  |  0.70/ 2.24   6.04/ 5.31  21.10/10.00  
+PLAIN_BANDIT_b0                       9  15.68%    7.94 s  |  8.14/ 4.92  17.13/ 8.75  21.77/10.15  

@@ -1,0 +1,18 @@
+     2151.42 real      2019.32 user        24.04 sys
+           404357120  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              381914  page reclaims
+                  12  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   7  signals received
+                 170  voluntary context switches
+             2949564  involuntary context switches
+       3347154631501  instructions retired
+       4981205164108  cycles elapsed
+           458851552  peak memory footprint

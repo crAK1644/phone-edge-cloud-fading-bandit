@@ -1,0 +1,4 @@
+exit=0 V12_frozen_defaults/PLAIN_BANDIT_b0.1_n200
+exit=0 V12_frozen_defaults/FADING_BANDIT_h60_F4_b0.1_n200
+exit=0 V12_frozen_defaults/FADING_BANDIT_h60_F4_b0.1_n600
+exit=0 V12_frozen_defaults/PLAIN_BANDIT_b0.1_n600

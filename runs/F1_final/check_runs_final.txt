@@ -1,0 +1,26 @@
+1000 runs checked in runs/F1_final
+PASS  config: base values as documented
+PASS  integrity: 8 result files
+PASS  integrity: meta.txt matches the folder, exit 0
+PASS  environment: one Java and one fingerprint for all runs
+PASS  integrity: run.log shows the folder's seed, policy and phones
+PASS  config: each run uses the base config
+PASS  bookkeeping: edge + cloud + phone = all
+PASS  bookkeeping: failure reasons add up
+PASS  scenario: phone path has no network (service = processing)
+PASS  scenario: tasks per app add up to the phone count
+FAIL  scenario: door rules hold  (200 problems, first: ['NETWORK_BASED/n1000_s1215800529: 267 tasks on the phone', 'NETWORK_BASED/n1000_s1299745596: 286 tasks on the phone', 'NETWORK_BASED/n1000_s1375532850: 307 tasks on the phone'])
+PASS  integrity: learner values as intended
+FAIL  scenario: same workload for every policy  (2 problems, first: ['phones 1000, seed 245858420: totals [310240, 310241]', 'phones 1000, seed 1215800529: totals [309557, 309558]'])
+PASS  integrity: all 1000 final runs present
+INFO  task counts vs expected (all tasks: phones x 1500 s x 0.2067/s; per app: phone count)
+          100 phones: all tasks -5.0% to +12.6%; per app -0.79% to +1.13%, allowed +/-2.44%
+          200 phones: all tasks -5.1% to +6.0%; per app -0.34% to +0.43%, allowed +/-1.87%
+          300 phones: all tasks -4.1% to +3.3%; per app -0.61% to +0.39%, allowed +/-1.62%
+          400 phones: all tasks -3.3% to +1.7%; per app -0.32% to +0.26%, allowed +/-1.47%
+          500 phones: all tasks -2.9% to +2.4%; per app -0.35% to +0.55%, allowed +/-1.37%
+          600 phones: all tasks -2.5% to +2.6%; per app -0.47% to +0.41%, allowed +/-1.29%
+          700 phones: all tasks -2.0% to +2.0%; per app -0.38% to +0.37%, allowed +/-1.23%
+          800 phones: all tasks -2.0% to +2.0%; per app -0.17% to +0.36%, allowed +/-1.18%
+          900 phones: all tasks -1.4% to +2.3%; per app -0.09% to +0.40%, allowed +/-1.15%
+         1000 phones: all tasks -0.9% to +1.9%; per app -0.14% to +0.43%, allowed +/-1.11%

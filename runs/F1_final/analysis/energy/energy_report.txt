@@ -1,0 +1,182 @@
+Estimated phone energy per successful task (J), mean over 10 seeds. Model and caveats: scripts/energy.py.
+
+Main model, phone2020s:
+phones  EDGE_UTIL_HEUR   FADING_BANDIT  FADING_BANDIT_  FADING_BANDIT_  FADING_BANDIT_  MOBILE_UTIL_HE   NETWORK_BASED    PLAIN_BANDIT          RANDOM  UTILIZATION_BA
+   100           0.641           1.961           1.310           1.970           1.946           5.132           4.988           3.110           3.680           0.641
+   200           0.750           2.111           1.441           2.125           2.107           5.183           4.536           3.247           4.791           0.750
+   300           0.867           2.274           1.630           2.308           2.210           5.178           3.892           3.274           6.046           0.867
+   400           1.008           2.482           1.862           2.523           2.386           5.187           3.425           3.348           6.304           1.008
+   500           1.210           2.682           2.100           2.767           2.531           5.187           3.114           3.391           6.339           1.210
+   600           1.648           2.904           2.440           3.025           2.716           5.185           2.997           3.457           6.599           1.648
+   700           2.715           3.229           2.909           3.388           2.979           5.193           3.213           3.674           6.473           2.700
+   800           4.023           3.634           3.452           3.736           3.394           5.202           3.648           4.005           6.266           4.248
+   900           4.485           4.150           4.069           4.198           3.917           5.215           4.386           4.175           6.030           5.107
+  1000           4.778           4.602           4.533           4.444           4.364           5.225           5.543           4.246           5.794           5.125
+
+Upper bound, each lost task charged like a success of its app and door:
+phones  EDGE_UTIL_HEUR   FADING_BANDIT  FADING_BANDIT_  FADING_BANDIT_  FADING_BANDIT_  MOBILE_UTIL_HE   NETWORK_BASED    PLAIN_BANDIT          RANDOM  UTILIZATION_BA
+   100           0.645           1.988           1.320           2.036           1.975           5.133           5.061           3.120           3.752           0.645
+   200           0.756           2.143           1.454           2.202           2.140           5.184           4.618           3.260           5.093           0.756
+   300           0.875           2.314           1.648           2.403           2.248           5.179           3.969           3.287           7.512           0.875
+   400           1.018           2.534           1.889           2.652           2.434           5.189           3.494           3.365           8.944           1.018
+   500           1.226           2.754           2.144           2.954           2.591           5.189           3.175           3.419          10.214           1.226
+   600           1.694           3.010           2.521           3.340           2.794           5.187           3.059           3.486          12.843           1.694
+   700           2.911           3.390           3.053           3.927           3.091           5.195           3.298           3.767          14.408           2.893
+   800           4.433           3.887           3.706           4.616           3.568           5.204           3.830           4.710          15.802           5.111
+   900           4.945           4.570           4.487           5.671           4.213           5.218           4.833           5.497          16.603           8.465
+  1000           5.271           5.282           5.193           6.854           4.855           5.228           6.769           5.875          16.957          12.071
+
+Old model, Kumar & Lu 2010 (C-37):
+phones  EDGE_UTIL_HEUR   FADING_BANDIT  FADING_BANDIT_  FADING_BANDIT_  FADING_BANDIT_  MOBILE_UTIL_HE   NETWORK_BASED    PLAIN_BANDIT          RANDOM  UTILIZATION_BA
+   100           0.713           1.592           1.227           1.594           1.566           2.566           4.381           2.215           2.443           0.713
+   200           0.857           1.748           1.379           1.755           1.727           2.601           4.041           2.339           3.412           0.857
+   300           1.010           1.913           1.576           1.936           1.844           2.605           3.519           2.382           4.480           1.010
+   400           1.191           2.124           1.816           2.152           2.021           2.618           3.157           2.470           4.675           1.191
+   500           1.443           2.322           2.060           2.388           2.172           2.624           2.935           2.538           4.682           1.443
+   600           1.961           2.549           2.402           2.640           2.362           2.631           2.894           2.635           4.880           1.961
+   700           3.224           2.869           2.851           2.993           2.622           2.644           3.172           2.864           4.745           3.200
+   800           5.142           3.255           3.362           3.324           3.015           2.658           3.687           2.443           4.541           5.408
+   900           5.211           3.737           3.912           3.749           3.492           2.676           4.775           2.174           4.322           6.275
+  1000           5.122           4.171           4.322           3.995           3.920           2.690           7.074           2.039           4.107           6.335
+
+Ratio to FADING_BANDIT, smallest and largest over the 10 phone counts, per variant:
+  EDGE_UTIL_HEURISTIC
+    phone2020s                             0.33 -   1.11
+    phone2020s P_base=0.05                 0.26 -   0.90
+    phone2020s P_base=0.3                  0.40 -   1.35
+    phone2020s P_cpu=0.9                   0.36 -   1.15
+    phone2020s P_cpu=3.5                   0.25 -   1.13
+    phone2020s P_tx=1.0                    0.34 -   1.16
+    phone2020s P_tx=1.6                    0.32 -   1.10
+    phone2020s P_rx=0.6                    0.33 -   1.13
+    phone2020s P_rx=1.3                    0.32 -   1.09
+    phone2020s E_tail=0.03                 0.29 -   1.11
+    phone2020s E_tail=0.17                 0.39 -   1.11
+    phone2020s screen on (P_base=0.75)     0.52 -   1.73
+    kl2010                                 0.45 -   1.58
+  FADING_BANDIT
+    phone2020s                             1.00 -   1.00
+    phone2020s P_base=0.05                 1.00 -   1.00
+    phone2020s P_base=0.3                  1.00 -   1.00
+    phone2020s P_cpu=0.9                   1.00 -   1.00
+    phone2020s P_cpu=3.5                   1.00 -   1.00
+    phone2020s P_tx=1.0                    1.00 -   1.00
+    phone2020s P_tx=1.6                    1.00 -   1.00
+    phone2020s P_rx=0.6                    1.00 -   1.00
+    phone2020s P_rx=1.3                    1.00 -   1.00
+    phone2020s E_tail=0.03                 1.00 -   1.00
+    phone2020s E_tail=0.17                 1.00 -   1.00
+    phone2020s screen on (P_base=0.75)     1.00 -   1.00
+    kl2010                                 1.00 -   1.00
+  FADING_BANDIT_NO_FADE
+    phone2020s                             0.67 -   0.99
+    phone2020s P_base=0.05                 0.65 -   0.96
+    phone2020s P_base=0.3                  0.69 -   1.01
+    phone2020s P_cpu=0.9                   0.74 -   1.01
+    phone2020s P_cpu=3.5                   0.52 -   0.96
+    phone2020s P_tx=1.0                    0.64 -   0.98
+    phone2020s P_tx=1.6                    0.67 -   0.99
+    phone2020s P_rx=0.6                    0.66 -   0.99
+    phone2020s P_rx=1.3                    0.68 -   0.98
+    phone2020s E_tail=0.03                 0.65 -   0.98
+    phone2020s E_tail=0.17                 0.70 -   0.99
+    phone2020s screen on (P_base=0.75)     0.73 -   1.04
+    kl2010                                 0.77 -   1.05
+  FADING_BANDIT_NO_FAIL
+    phone2020s                             0.97 -   1.05
+    phone2020s P_base=0.05                 0.98 -   1.06
+    phone2020s P_base=0.3                  0.95 -   1.04
+    phone2020s P_cpu=0.9                   0.97 -   1.05
+    phone2020s P_cpu=3.5                   0.95 -   1.04
+    phone2020s P_tx=1.0                    0.96 -   1.05
+    phone2020s P_tx=1.6                    0.97 -   1.05
+    phone2020s P_rx=0.6                    0.96 -   1.05
+    phone2020s P_rx=1.3                    0.97 -   1.05
+    phone2020s E_tail=0.03                 0.96 -   1.05
+    phone2020s E_tail=0.17                 0.97 -   1.05
+    phone2020s screen on (P_base=0.75)     0.94 -   1.03
+    kl2010                                 0.96 -   1.04
+  FADING_BANDIT_NO_WIPE
+    phone2020s                             0.92 -   1.00
+    phone2020s P_base=0.05                 0.92 -   1.00
+    phone2020s P_base=0.3                  0.93 -   1.00
+    phone2020s P_cpu=0.9                   0.91 -   0.99
+    phone2020s P_cpu=3.5                   0.95 -   1.01
+    phone2020s P_tx=1.0                    0.93 -   1.00
+    phone2020s P_tx=1.6                    0.92 -   1.00
+    phone2020s P_rx=0.6                    0.93 -   1.00
+    phone2020s P_rx=1.3                    0.92 -   1.00
+    phone2020s E_tail=0.03                 0.92 -   1.00
+    phone2020s E_tail=0.17                 0.93 -   1.00
+    phone2020s screen on (P_base=0.75)     0.94 -   1.00
+    kl2010                                 0.91 -   0.99
+  MOBILE_UTIL_HEURISTIC
+    phone2020s                             1.14 -   2.62
+    phone2020s P_base=0.05                 1.17 -   2.56
+    phone2020s P_base=0.3                  1.10 -   2.68
+    phone2020s P_cpu=0.9                   0.88 -   2.01
+    phone2020s P_cpu=3.5                   1.72 -   4.00
+    phone2020s P_tx=1.0                    1.27 -   2.96
+    phone2020s P_tx=1.6                    1.11 -   2.56
+    phone2020s P_rx=0.6                    1.20 -   2.77
+    phone2020s P_rx=1.3                    1.09 -   2.51
+    phone2020s E_tail=0.03                 1.15 -   2.73
+    phone2020s E_tail=0.17                 1.11 -   2.43
+    phone2020s screen on (P_base=0.75)     1.05 -   2.79
+    kl2010                                 0.64 -   1.61
+  NETWORK_BASED
+    phone2020s                             1.00 -   2.54
+    phone2020s P_base=0.05                 1.00 -   2.69
+    phone2020s P_base=0.3                  0.99 -   2.38
+    phone2020s P_cpu=0.9                   1.08 -   2.82
+    phone2020s P_cpu=3.5                   0.79 -   1.92
+    phone2020s P_tx=1.0                    0.94 -   2.32
+    phone2020s P_tx=1.6                    1.00 -   2.58
+    phone2020s P_rx=0.6                    0.97 -   2.41
+    phone2020s P_rx=1.3                    1.01 -   2.64
+    phone2020s E_tail=0.03                 0.99 -   2.61
+    phone2020s E_tail=0.17                 1.00 -   2.43
+    phone2020s screen on (P_base=0.75)     0.98 -   2.11
+    kl2010                                 1.11 -   2.75
+  PLAIN_BANDIT
+    phone2020s                             0.92 -   1.59
+    phone2020s P_base=0.05                 0.90 -   1.66
+    phone2020s P_base=0.3                  0.95 -   1.51
+    phone2020s P_cpu=0.9                   0.77 -   1.30
+    phone2020s P_cpu=3.5                   1.27 -   2.24
+    phone2020s P_tx=1.0                    1.02 -   1.72
+    phone2020s P_tx=1.6                    0.91 -   1.56
+    phone2020s P_rx=0.6                    0.97 -   1.64
+    phone2020s P_rx=1.3                    0.89 -   1.55
+    phone2020s E_tail=0.03                 0.93 -   1.63
+    phone2020s E_tail=0.17                 0.92 -   1.52
+    phone2020s screen on (P_base=0.75)     0.99 -   1.37
+    kl2010                                 0.49 -   1.39
+  RANDOM
+    phone2020s                             1.26 -   2.66
+    phone2020s P_base=0.05                 1.36 -   2.78
+    phone2020s P_base=0.3                  1.16 -   2.53
+    phone2020s P_cpu=0.9                   1.15 -   2.52
+    phone2020s P_cpu=3.5                   1.51 -   2.98
+    phone2020s P_tx=1.0                    1.29 -   2.68
+    phone2020s P_tx=1.6                    1.25 -   2.65
+    phone2020s P_rx=0.6                    1.27 -   2.65
+    phone2020s P_rx=1.3                    1.25 -   2.66
+    phone2020s E_tail=0.03                 1.27 -   2.74
+    phone2020s E_tail=0.17                 1.24 -   2.53
+    phone2020s screen on (P_base=0.75)     1.00 -   2.30
+    kl2010                                 0.98 -   2.34
+  UTILIZATION_BASED
+    phone2020s                             0.33 -   1.23
+    phone2020s P_base=0.05                 0.26 -   1.08
+    phone2020s P_base=0.3                  0.40 -   1.39
+    phone2020s P_cpu=0.9                   0.36 -   1.35
+    phone2020s P_cpu=3.5                   0.25 -   0.95
+    phone2020s P_tx=1.0                    0.34 -   1.21
+    phone2020s P_tx=1.6                    0.32 -   1.23
+    phone2020s P_rx=0.6                    0.33 -   1.22
+    phone2020s P_rx=1.3                    0.32 -   1.24
+    phone2020s E_tail=0.03                 0.29 -   1.23
+    phone2020s E_tail=0.17                 0.39 -   1.23
+    phone2020s screen on (P_base=0.75)     0.52 -   1.68
+    kl2010                                 0.45 -   1.68

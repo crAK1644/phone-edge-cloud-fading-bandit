@@ -1,0 +1,44 @@
+Simulation started at 27/10/2026 13:24:33
+Simulation seed: 245858420
+----------------------------------------------------------------------
+Output folder is available; cleaning 'out'
+Scenario started at 27/10/2026 13:24:33
+Scenario: DEFAULT_SCENARIO - Policy: NETWORK_BASED - #iteration: 1
+Duration: 30.0 min (warm up period: 5.0 min) - #devices: 1000
+Creating tasks...Done, 
+Creating device locations...Done.
+SimManager is starting...Done.
+.........10.........20.........30.........40.........50.........60.........70.........80.........90.........100
+AUGMENTED_REALITY
+# of tasks (Edge/Cloud): 148770(122571/26199)
+# of failed tasks (Edge/Cloud): 33996(33389/607)
+# of completed tasks (Edge/Cloud): 114774(89182/25592)
+---------------------------------------
+HEALTH_APP
+# of tasks (Edge/Cloud): 97796(78168/19628)
+# of failed tasks (Edge/Cloud): 9151(8964/187)
+# of completed tasks (Edge/Cloud): 88645(69204/19441)
+---------------------------------------
+INFOTAINMENT_APP
+# of tasks (Edge/Cloud): 60018(50323/9695)
+# of failed tasks (Edge/Cloud): 10900(10561/339)
+# of completed tasks (Edge/Cloud): 49118(39762/9356)
+---------------------------------------
+# of tasks (Edge/Cloud/Mobile): 306584(251062/55522/0)
+# of failed tasks (Edge/Cloud/Mobile): 54047(52914/1133/0)
+# of completed tasks (Edge/Cloud/Mobile): 252537(198148/54389/0)
+# of uncompleted tasks (Edge/Cloud/Mobile): 3656(3327/82/247)
+# of failed tasks due to vm capacity (Edge/Cloud/Mobile): 17807(17807/0/0)
+# of failed tasks due to Mobility/WLAN Range/Network(WLAN/MAN/WAN/GSM): 14031/0/22209(22209/0/0/0)
+percentage of failed tasks: 17.628774%
+average service time: 15.777790 seconds. (on Edge: 18.733224, on Cloud: 5.010660, on Mobile: 0.000000)
+average processing time: 13.452503 seconds. (on Edge: 17.101408, on Cloud: 0.158949, on Mobile: 0.000000)
+average network delay: 2.325286 seconds. (LAN delay: 1.603525, MAN delay: 0.030482, WAN delay: 4.851712, GSM delay: 0.000000)
+average server utilization Edge/Cloud/Mobile: 101.440576/1.334281/0.000000
+average cost: 0.0$
+average overhead: 689.2862869556142 ns
+average QoE (for all): 0.0%
+average QoE (for executed): 0.0%
+Scenario finished at 27/10/2026 13:56:16. It took 31 Minutes 43 Seconds
+----------------------------------------------------------------------
+Simulation finished at 27/10/2026 13:56:16. It took 31 Minutes 43 Seconds
